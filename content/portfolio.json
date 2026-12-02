@@ -19,7 +19,7 @@
     ],
     "onet_code": "15-1252.00",
     "years_experience": "5+",
-    "summary": "Software engineer with 5+ years shipping web platforms in TypeScript, Node.js, React and Python. I led a multitenant re-architecture that supported 5x revenue growth, and I now build LLM systems: I designed the context, architectural rules and validation harness my team's AI coding agents work inside, and I'm building RAG applications with LangGraph.",
+    "summary": "Software engineer with 5+ years shipping web platforms in TypeScript, Node.js, React and Python. I built an LLM agent in production that turns court filings into lawyer-reviewed analyses and client updates, introduced spec-driven development to standardize how my team codes with AI (12% more pull requests per month), and led a multitenant migration that made client onboarding automatic while the client base grew more than 5x.",
     "location": "Brazil",
     "work_preference": "Remote (Brazil or international)",
     "availability": "Available to start within 1 week",
@@ -36,7 +36,7 @@
     "i18n": {
       "pt": {
         "headline": "AI Engineer & Engenheiro de Software Full-Stack construindo aplicações com LLMs (RAG, LangGraph) sobre uma base sólida de TypeScript, Node.js e Python",
-        "summary": "Engenheiro de software com 5+ anos entregando plataformas web em TypeScript, Node.js, React e Python. Liderei uma rearquitetura multitenant que sustentou um crescimento de 5x no faturamento e hoje construo sistemas com LLMs: desenhei o contexto, as regras arquiteturais e a validação dentro das quais os agentes de IA do meu time trabalham, e estou construindo aplicações RAG com LangGraph.",
+        "summary": "Engenheiro de software com 5+ anos entregando plataformas web em TypeScript, Node.js, React e Python. Construí um agente com LLM em produção que transforma movimentações de processos em análises revisadas por advogados e atualizações para clientes, introduzi o spec-driven development para padronizar como o meu time programa com IA (12% mais pull requests por mês) e liderei uma migração multitenant que deixou o onboarding de clientes automático enquanto a base de clientes cresceu mais de 5x.",
         "work_preference": "Remoto (Brasil ou exterior)",
         "location": "Brasil",
         "availability": "Disponível para começar em 1 semana",
@@ -61,7 +61,21 @@
     "site": "https://josetropalde.dev",
     "github": "https://github.com/josetropalde",
     "linkedin": "https://www.linkedin.com/in/josetropalde",
-    "email": "josehenrique.tropalde@gmail.com"
+    "email": "josehenrique.tropalde@gmail.com",
+    "resume_pdf": "/cv/en/jose-tropalde.pdf",
+    "i18n": {
+      "pt": {
+        "resume_pdf": "/cv/pt/jose-tropalde.pdf"
+      }
+    }
+  },
+  "contact": {
+    "timezone": "GMT-3",
+    "i18n": {
+      "pt": {
+        "timezone": "GMT-3"
+      }
+    }
   },
   "about": {
     "photo": "/images/jose-tropalde.jpg",
@@ -85,7 +99,7 @@
       },
       {
         "type": "p",
-        "text": "Today I'm focusing my growth on AI engineering: building applications on top of large language models. I'm going deep on RAG, embeddings, reranking, information retrieval and workflow orchestration with LangChain and LangGraph, and I designed the context, rules and validation my team's AI coding agents work inside."
+        "text": "Today I'm focusing my growth on AI engineering: building applications on top of large language models. I'm going deep on RAG, embeddings, reranking, information retrieval and workflow orchestration with LangChain and LangGraph. In production, I built an LLM agent that turns court filings into analyses for lawyers and plain-language updates for their clients, with a lawyer approving everything before it is sent. On my team, I introduced spec-driven development, so we code with AI against a written spec instead of each person's own prompts."
       },
       {
         "type": "quote",
@@ -118,7 +132,7 @@
           },
           {
             "type": "p",
-            "text": "Hoje estou direcionando minha evolução para AI engineering: construir aplicações sobre modelos de linguagem. Estou me aprofundando em RAG, embeddings, reranking, information retrieval e orquestração de workflows com LangChain e LangGraph, e desenhei o contexto, as regras e a validação dentro dos quais os agentes de IA do meu time trabalham."
+            "text": "Hoje estou direcionando minha evolução para AI engineering: construir aplicações sobre modelos de linguagem. Estou me aprofundando em RAG, embeddings, reranking, information retrieval e orquestração de workflows com LangChain e LangGraph. Em produção, construí um agente com LLM que transforma movimentações de processos em análises para advogados e resumos em linguagem simples para os clientes deles, com o advogado aprovando tudo antes do envio. No meu time, introduzi o spec-driven development, para que a gente programe com IA a partir de uma especificação escrita, e não do prompt de cada pessoa."
           },
           {
             "type": "quote",
@@ -133,34 +147,36 @@
     }
   },
   "recruiter": {
+    "hiring": "Full-time · Contractor",
     "highlights": [
       {
+        "title": "LLM agent in production",
+        "text": "Built the scraper and LangChain agent that turn court filings into lawyer-reviewed analyses and client updates, routing between GPT-4.1 and GPT-4.1-mini to cut cost."
+      },
+      {
         "title": "Multitenant at scale",
-        "text": "Led a production SaaS platform's move to one isolated database per tenant, in Node.js and TypeScript."
+        "text": "Led the move from one codebase per client to a single multitenant platform; onboarding became automatic and the client base grew more than 5x."
       },
       {
-        "title": "AI agents with guardrails",
-        "text": "Designed the context, rules and validation my team's AI coding agents work inside."
-      },
-      {
-        "title": "RAG, measured",
-        "text": "Benchmarked semantic, hybrid and reranked retrieval: hybrid search lifted Recall@3 from 0.642 to 0.689."
+        "title": "AI adoption with method",
+        "text": "Introduced spec-driven development to standardize how the team codes with AI: 12% more pull requests per month."
       }
     ],
     "i18n": {
       "pt": {
+        "hiring": "CLT · PJ",
         "highlights": [
           {
-            "title": "Multitenant em produção",
-            "text": "Liderei a migração de uma plataforma SaaS em produção para um banco isolado por tenant, em Node.js e TypeScript."
+            "title": "Agente de IA em produção",
+            "text": "Construí o scraper e o agente em LangChain que transformam movimentações de processos em análises revisadas por advogados e atualizações para clientes, roteando entre GPT-4.1 e GPT-4.1-mini para reduzir custo."
           },
           {
-            "title": "Agentes de IA com regras",
-            "text": "Desenhei o contexto, as regras e a validação dentro dos quais os agentes de IA do meu time trabalham."
+            "title": "Multitenant em escala",
+            "text": "Liderei a mudança de uma codebase por cliente para uma plataforma multitenant; o onboarding ficou automático e a base de clientes cresceu mais de 5x."
           },
           {
-            "title": "RAG medido",
-            "text": "Comparei busca semântica, híbrida e com reranking: a híbrida subiu o Recall@3 de 0,642 para 0,689."
+            "title": "IA com método",
+            "text": "Introduzi o spec-driven development para padronizar como o time programa com IA: 12% mais pull requests por mês."
           }
         ]
       }
@@ -181,7 +197,7 @@
       {
         "name": "LangChain",
         "proof": [
-          "artifact:weather-intelligence-langchain-python"
+          "artifact:legal-updates-agent"
         ]
       },
       {
@@ -206,14 +222,34 @@
       {
         "name": "Prompt Engineering",
         "proof": [
-          "brag/entries/2026-12-02.md#ai-harness-engineering"
+          "brag/entries/2026-12-02.md#ai-harness-engineering",
+          "artifact:spec-driven-development"
         ]
       },
       {
         "name": "AI Coding Agents",
         "proof": [
           "brag/entries/2026-12-02.md#ai-assisted-workflows",
-          "brag/entries/2026-12-02.md#ai-harness-engineering"
+          "brag/entries/2026-12-02.md#ai-harness-engineering",
+          "artifact:spec-driven-development"
+        ]
+      },
+      {
+        "name": "LLM Agents",
+        "proof": [
+          "artifact:legal-updates-agent"
+        ]
+      },
+      {
+        "name": "Model Routing",
+        "proof": [
+          "artifact:legal-updates-agent"
+        ]
+      },
+      {
+        "name": "Human-in-the-loop",
+        "proof": [
+          "artifact:legal-updates-agent"
         ]
       }
     ],
@@ -221,7 +257,8 @@
       {
         "name": "TypeScript",
         "proof": [
-          "brag/entries/2026-12-02.md#multitenant-migration"
+          "brag/entries/2026-12-02.md#multitenant-migration",
+          "artifact:multitenant-migration"
         ]
       },
       {
@@ -233,7 +270,8 @@
       {
         "name": "Python",
         "proof": [
-          "brag/entries/2024-12-31.md#python-etl"
+          "brag/entries/2024-12-31.md#python-etl",
+          "artifact:legal-updates-agent"
         ]
       },
       {
@@ -251,7 +289,8 @@
       {
         "name": "Node.js",
         "proof": [
-          "brag/entries/2026-12-02.md#multitenant-migration"
+          "brag/entries/2026-12-02.md#multitenant-migration",
+          "artifact:multitenant-migration"
         ]
       },
       {
@@ -281,6 +320,12 @@
       {
         "name": "WebSockets",
         "proof": []
+      },
+      {
+        "name": "Pydantic",
+        "proof": [
+          "artifact:legal-updates-agent"
+        ]
       }
     ],
     "frontend": [
@@ -293,15 +338,12 @@
       {
         "name": "Next.js",
         "proof": [
-          "brag/entries/2024-12-31.md#seo-core-web-vitals",
-          "artifact:josetropalde.dev"
+          "brag/entries/2024-12-31.md#seo-core-web-vitals"
         ]
       },
       {
         "name": "Tailwind CSS",
-        "proof": [
-          "artifact:josetropalde.dev"
-        ]
+        "proof": []
       },
       {
         "name": "React Native",
@@ -312,7 +354,8 @@
       {
         "name": "PostgreSQL",
         "proof": [
-          "brag/entries/2024-12-31.md#query-optimization"
+          "brag/entries/2024-12-31.md#query-optimization",
+          "artifact:multitenant-migration"
         ]
       },
       {
@@ -351,9 +394,7 @@
       },
       {
         "name": "GitHub Actions",
-        "proof": [
-          "artifact:josetropalde.dev"
-        ]
+        "proof": []
       },
       {
         "name": "CI/CD",
@@ -379,15 +420,11 @@
       },
       {
         "name": "Vitest",
-        "proof": [
-          "artifact:josetropalde.dev"
-        ]
+        "proof": []
       },
       {
         "name": "Playwright",
-        "proof": [
-          "artifact:josetropalde.dev"
-        ]
+        "proof": []
       },
       {
         "name": "React Testing Library",
@@ -396,6 +433,12 @@
       {
         "name": "TDD",
         "proof": []
+      },
+      {
+        "name": "Pytest",
+        "proof": [
+          "artifact:legal-updates-agent"
+        ]
       }
     ]
   },
@@ -407,6 +450,7 @@
       "start": "2025-01",
       "end": "present",
       "highlights": [
+        "brag/entries/2026-12-02.md#legal-updates-agent",
         "brag/entries/2026-12-02.md#multitenant-migration",
         "brag/entries/2026-12-02.md#ai-harness-engineering",
         "brag/entries/2026-12-02.md#ai-assisted-workflows",
@@ -472,158 +516,621 @@
       }
     }
   ],
-  "certifications": [
+  "certifications": [],
+  "books": [
     {
-      "name": "Deep JavaScript Foundations, v3",
-      "issuer": "Frontend Masters"
+      "slug": "grokking-algorithms",
+      "title": "Grokking Algorithms",
+      "author": "Aditya Y. Bhargava",
+      "status": "reading",
+      "color": "green",
+      "page": 0,
+      "pages": 256,
+      "note": "Revisiting the fundamentals with pictures instead of proofs.",
+      "reading_minutes": 3,
+      "body": [
+        {
+          "type": "h2",
+          "text": "What it covers"
+        },
+        {
+          "type": "p",
+          "text": "An illustrated introduction to the algorithms that show up everywhere: binary search, sorting, recursion, hash tables, graph search and dynamic programming."
+        },
+        {
+          "type": "h2",
+          "text": "Main ideas"
+        },
+        {
+          "type": "p",
+          "text": "Big O describes how runtime grows with the input, not how long a run takes. O(log n) binary search against O(n) simple search is the first example of why that matters."
+        },
+        {
+          "type": "p",
+          "text": "Divide and conquer: solve the base case, then shrink the problem until you reach it. Quicksort and recursion both follow this shape."
+        },
+        {
+          "type": "p",
+          "text": "Hash tables give near-constant lookup and are the default answer for caching, deduplication and fast membership checks."
+        },
+        {
+          "type": "p",
+          "text": "Breadth-first search finds the shortest path in an unweighted graph; Dijkstra's algorithm handles positive weights."
+        },
+        {
+          "type": "p",
+          "text": "Greedy algorithms and dynamic programming: when a locally best choice is good enough, and when you need to build the answer from subproblems."
+        }
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Entendendo Algoritmos",
+          "author": "Aditya Y. Bhargava",
+          "note": "Revisitando os fundamentos com desenhos em vez de provas.",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Sobre o que é"
+            },
+            {
+              "type": "p",
+              "text": "Uma introdução ilustrada aos algoritmos que aparecem em todo lugar: busca binária, ordenação, recursão, tabelas hash, busca em grafos e programação dinâmica."
+            },
+            {
+              "type": "h2",
+              "text": "Principais ideias"
+            },
+            {
+              "type": "p",
+              "text": "Big O descreve como o tempo cresce com a entrada, não quanto uma execução demora. Busca binária O(log n) contra busca simples O(n) é o primeiro exemplo de por que isso importa."
+            },
+            {
+              "type": "p",
+              "text": "Dividir para conquistar: resolva o caso base e reduza o problema até chegar nele. Quicksort e recursão seguem esse formato."
+            },
+            {
+              "type": "p",
+              "text": "Tabelas hash dão busca quase constante e são a resposta padrão para cache, deduplicação e verificação rápida de pertencimento."
+            },
+            {
+              "type": "p",
+              "text": "Busca em largura encontra o menor caminho em um grafo sem pesos; o algoritmo de Dijkstra resolve pesos positivos."
+            },
+            {
+              "type": "p",
+              "text": "Algoritmos gulosos e programação dinâmica: quando a melhor escolha local basta, e quando é preciso montar a resposta a partir de subproblemas."
+            }
+          ]
+        }
+      }
     },
     {
-      "name": "Complete Intro to React, v9",
-      "issuer": "Frontend Masters"
+      "slug": "system-design-interview",
+      "title": "System Design Interview – An Insider's Guide",
+      "author": "Alex Xu",
+      "status": "reading",
+      "color": "yellow",
+      "page": 0,
+      "pages": 322,
+      "note": "Practicing how to reason about scale out loud.",
+      "reading_minutes": 3,
+      "body": [
+        {
+          "type": "h2",
+          "text": "What it covers"
+        },
+        {
+          "type": "p",
+          "text": "A framework for system design interviews, followed by worked designs: rate limiter, consistent hashing, key-value store, unique ID generator, URL shortener, web crawler, notification system, news feed, chat, search autocomplete, YouTube and Google Drive."
+        },
+        {
+          "type": "h2",
+          "text": "Main ideas"
+        },
+        {
+          "type": "p",
+          "text": "A four-step framework: understand the problem and scope it, propose a high-level design, deep dive into the parts that matter, then wrap up with bottlenecks and trade-offs."
+        },
+        {
+          "type": "p",
+          "text": "Back-of-the-envelope estimates (QPS, storage, bandwidth) shape the design before any box gets drawn."
+        },
+        {
+          "type": "p",
+          "text": "Scaling from one server to millions follows a repeatable path: load balancers, replication, caching, CDN, stateless web tiers, sharding and message queues."
+        },
+        {
+          "type": "p",
+          "text": "Consistent hashing spreads keys across nodes so adding or removing a node moves only a small share of the data."
+        },
+        {
+          "type": "p",
+          "text": "Every design is a set of trade-offs between consistency, availability, latency and cost, and saying which one you picked is the point."
+        }
+      ],
+      "i18n": {
+        "pt": {
+          "title": "System Design Interview – An Insider's Guide",
+          "author": "Alex Xu",
+          "note": "Praticando como raciocinar sobre escala em voz alta.",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Sobre o que é"
+            },
+            {
+              "type": "p",
+              "text": "Um método para entrevistas de system design, seguido de projetos resolvidos: rate limiter, consistent hashing, key-value store, gerador de IDs únicos, encurtador de URL, web crawler, sistema de notificações, news feed, chat, autocomplete de busca, YouTube e Google Drive."
+            },
+            {
+              "type": "h2",
+              "text": "Principais ideias"
+            },
+            {
+              "type": "p",
+              "text": "Um método em quatro passos: entender e delimitar o problema, propor um desenho de alto nível, aprofundar nas partes que importam e fechar com gargalos e trade-offs."
+            },
+            {
+              "type": "p",
+              "text": "Estimativas de guardanapo (QPS, armazenamento, banda) definem o desenho antes de qualquer caixa ser desenhada."
+            },
+            {
+              "type": "p",
+              "text": "Escalar de um servidor para milhões segue um caminho repetível: load balancers, replicação, cache, CDN, camada web sem estado, sharding e filas de mensagens."
+            },
+            {
+              "type": "p",
+              "text": "Consistent hashing distribui as chaves entre os nós de forma que adicionar ou remover um nó mova só uma pequena parte dos dados."
+            },
+            {
+              "type": "p",
+              "text": "Todo desenho é um conjunto de trade-offs entre consistência, disponibilidade, latência e custo, e dizer qual você escolheu é o que importa."
+            }
+          ]
+        }
+      }
     },
     {
-      "name": "Complete Intro to Databases, v2",
-      "issuer": "Frontend Masters"
+      "slug": "cracking-the-coding-interview",
+      "title": "Cracking the Coding Interview",
+      "author": "Gayle Laakmann McDowell",
+      "status": "reading",
+      "color": "blue",
+      "page": 0,
+      "pages": 687,
+      "note": "Sharpening problem solving under interview conditions.",
+      "reading_minutes": 3,
+      "body": [
+        {
+          "type": "h2",
+          "text": "What it covers"
+        },
+        {
+          "type": "p",
+          "text": "189 programming questions with solutions, plus how technical interviews are run and evaluated at large tech companies."
+        },
+        {
+          "type": "h2",
+          "text": "Main ideas"
+        },
+        {
+          "type": "p",
+          "text": "Interviewers grade the process, not only the answer: clarify the problem, talk through a brute force, then optimize."
+        },
+        {
+          "type": "p",
+          "text": "Optimization techniques that apply to most problems: look for bottlenecks, unnecessary work and duplicated work (BUD), and try simpler or smaller versions first."
+        },
+        {
+          "type": "p",
+          "text": "Most problems come down to a short list of building blocks: arrays and strings, linked lists, stacks and queues, trees and graphs, bit manipulation, recursion and dynamic programming."
+        },
+        {
+          "type": "p",
+          "text": "Big O for both time and space is expected for every solution you give."
+        },
+        {
+          "type": "p",
+          "text": "Behavioral questions deserve the same preparation: a few well-structured stories about your projects, conflicts and mistakes."
+        }
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Cracking the Coding Interview",
+          "author": "Gayle Laakmann McDowell",
+          "note": "Afiando a resolução de problemas em condições de entrevista.",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Sobre o que é"
+            },
+            {
+              "type": "p",
+              "text": "189 questões de programação com soluções, além de como as entrevistas técnicas são conduzidas e avaliadas em grandes empresas de tecnologia."
+            },
+            {
+              "type": "h2",
+              "text": "Principais ideias"
+            },
+            {
+              "type": "p",
+              "text": "O entrevistador avalia o processo, não só a resposta: esclareça o problema, explique uma força bruta e depois otimize."
+            },
+            {
+              "type": "p",
+              "text": "Técnicas de otimização que servem para quase todo problema: procurar gargalos, trabalho desnecessário e trabalho duplicado (BUD), e tentar versões mais simples ou menores primeiro."
+            },
+            {
+              "type": "p",
+              "text": "A maioria dos problemas se resume a poucos blocos: arrays e strings, listas ligadas, pilhas e filas, árvores e grafos, manipulação de bits, recursão e programação dinâmica."
+            },
+            {
+              "type": "p",
+              "text": "Big O de tempo e de espaço é esperado em toda solução apresentada."
+            },
+            {
+              "type": "p",
+              "text": "Perguntas comportamentais merecem o mesmo preparo: algumas histórias bem estruturadas sobre seus projetos, conflitos e erros."
+            }
+          ]
+        }
+      }
     },
     {
-      "name": "Practical Prompt Engineering",
-      "issuer": "Frontend Masters"
+      "slug": "the-pragmatic-programmer",
+      "title": "The Pragmatic Programmer",
+      "author": "David Thomas, Andrew Hunt",
+      "status": "reading",
+      "color": "green",
+      "page": 0,
+      "pages": 352,
+      "note": "Re-reading the habits behind good engineering, 20th anniversary edition.",
+      "reading_minutes": 3,
+      "body": [
+        {
+          "type": "h2",
+          "text": "What it covers"
+        },
+        {
+          "type": "p",
+          "text": "A collection of practical habits for software developers, from taking responsibility for your work to how you design, test and ship code."
+        },
+        {
+          "type": "h2",
+          "text": "Main ideas"
+        },
+        {
+          "type": "p",
+          "text": "Take responsibility: offer options instead of excuses, and don't leave broken windows, because small neglect invites more."
+        },
+        {
+          "type": "p",
+          "text": "DRY is about knowledge, not code: every piece of knowledge should have a single, authoritative representation in the system."
+        },
+        {
+          "type": "p",
+          "text": "Orthogonality and easy-to-change design: keep components decoupled so a change in one place doesn't ripple through the rest."
+        },
+        {
+          "type": "p",
+          "text": "Tracer bullets: build a thin end-to-end version first, then grow it, instead of perfecting one layer at a time."
+        },
+        {
+          "type": "p",
+          "text": "Invest in your knowledge portfolio and your tools: learn continuously, automate repetitive work and master your editor, shell and version control."
+        }
+      ],
+      "i18n": {
+        "pt": {
+          "title": "O Programador Pragmático",
+          "author": "David Thomas, Andrew Hunt",
+          "note": "Relendo os hábitos por trás da boa engenharia, edição de 20 anos.",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Sobre o que é"
+            },
+            {
+              "type": "p",
+              "text": "Uma coleção de hábitos práticos para quem desenvolve software, desde assumir a responsabilidade pelo próprio trabalho até projetar, testar e entregar código."
+            },
+            {
+              "type": "h2",
+              "text": "Principais ideias"
+            },
+            {
+              "type": "p",
+              "text": "Assuma a responsabilidade: ofereça opções em vez de desculpas e não deixe janelas quebradas, porque um pequeno descuido atrai outros."
+            },
+            {
+              "type": "p",
+              "text": "DRY é sobre conhecimento, não sobre código: cada conhecimento deve ter uma única representação oficial no sistema."
+            },
+            {
+              "type": "p",
+              "text": "Ortogonalidade e design fácil de mudar: mantenha os componentes desacoplados para que uma mudança não se espalhe pelo resto."
+            },
+            {
+              "type": "p",
+              "text": "Balas traçantes: construa primeiro uma versão fina de ponta a ponta e depois aumente, em vez de aperfeiçoar uma camada de cada vez."
+            },
+            {
+              "type": "p",
+              "text": "Invista no seu portfólio de conhecimento e nas suas ferramentas: aprenda sempre, automatize o repetitivo e domine editor, terminal e controle de versão."
+            }
+          ]
+        }
+      }
     },
     {
-      "name": "JavaScript: programando na linguagem da web",
-      "issuer": "Alura"
+      "slug": "antifragile",
+      "title": "Antifragile: Things That Gain from Disorder",
+      "author": "Nassim Nicholas Taleb",
+      "status": "reading",
+      "color": "yellow",
+      "page": 0,
+      "pages": 544,
+      "note": "Thinking about systems that get stronger under stress.",
+      "reading_minutes": 3,
+      "body": [
+        {
+          "type": "h2",
+          "text": "What it covers"
+        },
+        {
+          "type": "p",
+          "text": "Taleb's argument that some things don't just survive volatility and shocks, they benefit from them, and how to build a life, a career or a system that does."
+        },
+        {
+          "type": "h2",
+          "text": "Main ideas"
+        },
+        {
+          "type": "p",
+          "text": "The triad: fragile things break under stress, robust things resist it, and antifragile things get better with it."
+        },
+        {
+          "type": "p",
+          "text": "Small, frequent stressors are information. Suppressing all volatility makes a system look stable while it piles up hidden risk."
+        },
+        {
+          "type": "p",
+          "text": "The barbell strategy: keep most of your exposure very safe and a small part in bets with limited downside and large upside."
+        },
+        {
+          "type": "p",
+          "text": "Optionality beats prediction: favor choices that keep options open and let you benefit from surprises you can't forecast."
+        },
+        {
+          "type": "p",
+          "text": "Via negativa and skin in the game: often the best improvement is removing something, and decisions should be made by people who bear their consequences."
+        }
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Antifrágil: Coisas que se beneficiam com o caos",
+          "author": "Nassim Nicholas Taleb",
+          "note": "Pensando em sistemas que ficam mais fortes sob estresse.",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Sobre o que é"
+            },
+            {
+              "type": "p",
+              "text": "O argumento de Taleb de que algumas coisas não apenas sobrevivem à volatilidade e aos choques, mas se beneficiam deles, e como construir uma vida, uma carreira ou um sistema assim."
+            },
+            {
+              "type": "h2",
+              "text": "Principais ideias"
+            },
+            {
+              "type": "p",
+              "text": "A tríade: o frágil quebra com o estresse, o robusto resiste e o antifrágil melhora com ele."
+            },
+            {
+              "type": "p",
+              "text": "Estressores pequenos e frequentes são informação. Eliminar toda a volatilidade faz um sistema parecer estável enquanto ele acumula risco escondido."
+            },
+            {
+              "type": "p",
+              "text": "A estratégia barbell: manter a maior parte da exposição muito segura e uma pequena parte em apostas com perda limitada e ganho potencial grande."
+            },
+            {
+              "type": "p",
+              "text": "Opcionalidade vence previsão: prefira escolhas que mantêm opções abertas e permitem ganhar com surpresas que ninguém consegue prever."
+            },
+            {
+              "type": "p",
+              "text": "Via negativa e skin in the game: muitas vezes a melhor melhoria é tirar algo, e as decisões devem ser tomadas por quem arca com as consequências."
+            }
+          ]
+        }
+      }
     }
   ],
   "artifacts": [
     {
-      "name": "josetropalde.dev",
-      "status": "in-progress",
-      "one_liner": "Bilingual (EN/PT) portfolio generated from a single JSON record, with tests, CI and an embedded AI assistant",
+      "name": "legal-updates-agent",
+      "title": "AI agent for legal case updates",
+      "status": "shipped",
+      "kind": "work-case-study",
+      "category": "ai",
+      "featured": true,
+      "depth": 4,
+      "one_liner": "Built the scraper and LLM agent that turn every court filing into an analysis for the lawyer and a plain-language update for the client, cutting hours of manual work to minutes",
       "url": null,
-      "repo": "https://github.com/josetropalde/josetropalde.dev",
-      "depth": 1,
-      "depth_target": 3,
-      "lane": [
-        "full-stack-engineer"
-      ],
+      "repo": null,
       "skills": [
-        "TypeScript",
-        "Next.js",
-        "React",
-        "Tailwind CSS",
-        "i18n",
-        "Vitest",
-        "Playwright",
-        "GitHub Actions",
-        "SEO",
-        "Accessibility"
+        "Python",
+        "LangChain",
+        "OpenAI",
+        "LLM Agents",
+        "Model Routing",
+        "HTTPX",
+        "BeautifulSoup",
+        "Pydantic",
+        "Pytest",
+        "Human-in-the-loop"
       ],
-      "evidence": [],
-      "evidence_target": [
-        "Lighthouse scores",
-        "Playwright E2E in CI",
-        "ADR-001 single JSON record",
-        "JSON-LD Person schema",
-        "llms.txt"
+      "year": "2025",
+      "period": "2025",
+      "role": "Built the scraper and the AI agent, on a multi-person team",
+      "body": [
+        {
+          "type": "h2",
+          "text": "The problem"
+        },
+        {
+          "type": "p",
+          "text": "A law firm followed more than 200 cases, each one a different client. To update a client, a lawyer had to open the case, read the new filing, interpret it and write a summary by hand. That took hours of work (estimated), so clients didn't hear about every development in their case."
+        },
+        {
+          "type": "h2",
+          "text": "What I built"
+        },
+        {
+          "type": "p",
+          "text": "A daily pipeline. A cron job triggers a Python scraper (HTTPX, BeautifulSoup, Pydantic models, tested with Pytest) that collects new filings from the cases the firm's lawyers are registered on. Each filing goes to an agent built with LangChain on OpenAI models, which produces two outputs."
+        },
+        {
+          "type": "p",
+          "text": "For the lawyer: an analysis of where the case stands, with suggestions on how to proceed and how to draft the next filing."
+        },
+        {
+          "type": "p",
+          "text": "For the client: a plain-language summary saying the case moved forward and what that means."
+        },
+        {
+          "type": "p",
+          "text": "Jobs are distributed through a queue (BullMQ), and the content lands in a dashboard."
+        },
+        {
+          "type": "h2",
+          "text": "A human in the loop"
+        },
+        {
+          "type": "p",
+          "text": "Nothing reaches a client without approval. The lawyer reads the content, edits it if needed and approves sending. The agent's tone and behavior were tuned from the lawyers' feedback."
+        },
+        {
+          "type": "quote",
+          "text": "The AI writes the draft; the lawyer is still the one who answers for what the client receives."
+        },
+        {
+          "type": "h2",
+          "text": "Choosing the model per task"
+        },
+        {
+          "type": "p",
+          "text": "We started with GPT-4.1 for everything, at roughly US$10 per firm per month. Then we routed tasks by difficulty: GPT-4.1 kept the legal analysis and GPT-4.1-mini took over the client summaries, bringing the cost down to roughly US$8 per firm per month (estimated)."
+        },
+        {
+          "type": "h2",
+          "text": "The result"
+        },
+        {
+          "type": "p",
+          "text": "Every published filing now becomes a client update, every day. Work that took hours per update (estimated) now takes minutes, across several firms and thousands of cases. The system is still in production."
+        }
       ],
-      "case_study": null,
       "i18n": {
         "pt": {
-          "one_liner": "Portfólio bilíngue (EN/PT) gerado a partir de um único registro JSON, com testes, CI e um assistente de IA embutido",
-          "role": "Projeto solo"
+          "title": "Agente de IA para atualizações de processos jurídicos",
+          "one_liner": "Construí o scraper e o agente com LLM que transformam cada movimentação de processo em análise para o advogado e resumo para o cliente, levando horas de trabalho manual para minutos",
+          "role": "Desenvolvi o scraper e o agente de IA, num time com mais pessoas",
+          "body": [
+            {
+              "type": "h2",
+              "text": "O problema"
+            },
+            {
+              "type": "p",
+              "text": "Um escritório de advocacia acompanhava mais de 200 processos, cada um de um cliente. Para avisar um cliente, o advogado precisava abrir o processo, ler a movimentação, interpretar e escrever um resumo à mão. Isso levava horas de trabalho (estimado), então os clientes não ficavam sabendo de toda movimentação do processo."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu construí"
+            },
+            {
+              "type": "p",
+              "text": "Um pipeline diário. Um cron dispara um scraper em Python (HTTPX, BeautifulSoup, modelos Pydantic, testado com Pytest) que coleta as novas movimentações dos processos em que os advogados do escritório estão habilitados. Cada movimentação vai para um agente construído com LangChain sobre modelos da OpenAI, que gera duas saídas."
+            },
+            {
+              "type": "p",
+              "text": "Para o advogado: uma análise do momento do processo, com sugestões de como agir e de como redigir a próxima peça."
+            },
+            {
+              "type": "p",
+              "text": "Para o cliente: um resumo em linguagem simples dizendo que o processo avançou e o que isso significa."
+            },
+            {
+              "type": "p",
+              "text": "As tarefas são distribuídas por uma fila (BullMQ), e o conteúdo vai para um dashboard."
+            },
+            {
+              "type": "h2",
+              "text": "Humano no circuito"
+            },
+            {
+              "type": "p",
+              "text": "Nada chega ao cliente sem aprovação. O advogado lê, edita se precisar e aprova o envio. O tom e o comportamento do agente foram ajustados a partir do feedback dos advogados."
+            },
+            {
+              "type": "quote",
+              "text": "A IA escreve o rascunho; o advogado continua sendo quem responde pelo que o cliente recebe."
+            },
+            {
+              "type": "h2",
+              "text": "O modelo certo para cada tarefa"
+            },
+            {
+              "type": "p",
+              "text": "Começamos com o GPT-4.1 para tudo, a cerca de US$10 por escritório por mês. Depois passamos a rotear as tarefas pela dificuldade: o GPT-4.1 ficou com a análise jurídica e o GPT-4.1-mini assumiu os resumos para os clientes, e o custo caiu para cerca de US$8 por escritório por mês (estimado)."
+            },
+            {
+              "type": "h2",
+              "text": "O resultado"
+            },
+            {
+              "type": "p",
+              "text": "Toda movimentação publicada passou a virar uma atualização para o cliente, todos os dias. O trabalho que levava horas por atualização (estimado) passou a levar minutos, em vários escritórios e milhares de processos. O sistema continua em produção."
+            }
+          ]
         }
       },
-      "category": "fullstack",
-      "year": "2026",
-      "main_tech": "Next.js",
-      "role": "Solo project",
-      "period": "2026"
+      "case_study": null
     },
     {
       "name": "multitenant-migration",
+      "title": "Multitenant migration",
       "status": "shipped",
       "kind": "work-case-study",
-      "one_liner": "Led a production SaaS platform's migration to one isolated database per tenant",
+      "category": "fullstack",
+      "featured": true,
+      "depth": 4,
+      "one_liner": "Merged one codebase per client into a single multitenant platform: onboarding went from about a week of manual work to automatic at signup, and the client base grew more than 5x",
       "url": null,
       "repo": null,
-      "depth": 4,
-      "lane": [
-        "full-stack-engineer",
-        "ai-engineer"
-      ],
       "skills": [
         "Node.js",
         "TypeScript",
         "Multitenancy",
         "PostgreSQL",
-        "System Design"
+        "System Design",
+        "Technical Leadership"
       ],
-      "evidence": [],
-      "case_study": null,
-      "i18n": {
-        "pt": {
-          "one_liner": "Liderei a migração de uma plataforma SaaS em produção para um banco isolado por tenant",
-          "role": "Líder técnico da migração",
-          "body": [
-            {
-              "type": "h2",
-              "text": "O ponto de partida"
-            },
-            {
-              "type": "p",
-              "text": "A plataforma atendia várias organizações, e cada nova organização aumentava a pressão sobre a mesma base. Para crescer junto com o negócio, ela precisava de uma arquitetura em que cada cliente tivesse os próprios dados isolados, sem que o time precisasse manter uma cópia da aplicação para cada um."
-            },
-            {
-              "type": "h2",
-              "text": "O que eu fiz"
-            },
-            {
-              "type": "p",
-              "text": "Liderei a migração da plataforma para uma arquitetura multitenant, em Node.js e TypeScript. Cada tenant passou a ter um banco de dados isolado. Uma camada de middlewares identifica a organização em cada requisição e carrega o contexto dela até o acesso aos dados, então o código das funcionalidades não precisa saber de qual cliente está tratando."
-            },
-            {
-              "type": "quote",
-              "text": "Isolar os dados por tenant e resolver o contexto num único ponto da requisição foi o que deixou o resto do código simples."
-            },
-            {
-              "type": "h2",
-              "text": "As decisões"
-            },
-            {
-              "type": "p",
-              "text": "Banco isolado por tenant. Cada organização tem o próprio banco, o que separa os dados de um cliente dos outros e permite tratar cada tenant de forma independente."
-            },
-            {
-              "type": "p",
-              "text": "Contexto resolvido em middleware. A identificação do tenant fica concentrada na entrada da requisição, em vez de espalhada pelas regras de negócio."
-            },
-            {
-              "type": "p",
-              "text": "Liderança técnica. Além da implementação, conduzi o alinhamento técnico da mudança com o time."
-            },
-            {
-              "type": "h2",
-              "text": "O resultado"
-            },
-            {
-              "type": "p",
-              "text": "A plataforma ganhou capacidade de escalar com o negócio, e cada nova organização passou a ser só mais um tenant isolado."
-            }
-          ]
-        }
-      },
-      "featured": true,
-      "category": "fullstack",
-      "main_tech": "Node.js",
+      "year": "2025",
+      "period": "2025",
       "role": "Tech lead of the migration",
       "body": [
         {
           "type": "h2",
-          "text": "Where it started"
+          "text": "The problem"
         },
         {
           "type": "p",
-          "text": "The platform served many organizations, and each new one added pressure to the same foundation. To grow with the business, it needed an architecture where every customer's data was isolated, without the team maintaining a copy of the application per customer."
+          "text": "Every client had its own codebase. Each fix had to be repeated in every copy, and each new client needed manual work from the team and about a week (estimated) before it was ready. The architecture was holding back the growth of the business."
         },
         {
           "type": "h2",
@@ -631,27 +1138,27 @@
         },
         {
           "type": "p",
-          "text": "I led the platform's migration to a multitenant architecture in Node.js and TypeScript. Each tenant got its own isolated database. A middleware layer identifies the organization on every request and carries its context all the way to data access, so feature code never has to know which customer it is serving."
+          "text": "I led the migration to a single multitenant codebase in Node.js and TypeScript, with one isolated database per tenant and a middleware layer that identifies the organization on every request and carries its context all the way to data access."
+        },
+        {
+          "type": "p",
+          "text": "Multitenancy was a new domain for me. I researched it, validated each decision with proofs of concept and only then brought it to the team."
         },
         {
           "type": "quote",
-          "text": "Isolating data per tenant and resolving context in one place in the request is what kept the rest of the code simple."
+          "text": "Validate it in a proof of concept first, then change production with the team."
         },
         {
           "type": "h2",
-          "text": "The decisions"
+          "text": "What it unlocked"
         },
         {
           "type": "p",
-          "text": "One database per tenant. Each organization has its own database, which keeps one customer's data apart from the others and lets each tenant be handled independently."
+          "text": "Features that used to be impractical became simple. Dynamic themes are the clearest example: a new theme used to mean a new codebase, and now it is a folder in the project that reuses the same components."
         },
         {
           "type": "p",
-          "text": "Context resolved in middleware. Tenant identification lives at the edge of the request instead of being scattered through business logic."
-        },
-        {
-          "type": "p",
-          "text": "Technical leadership. Beyond the implementation, I drove the technical alignment for the change across the team."
+          "text": "Client data was moved from the legacy databases to the new tenant format one client at a time, with a dedicated Python migration tool."
         },
         {
           "type": "h2",
@@ -659,42 +1166,29 @@
         },
         {
           "type": "p",
-          "text": "The platform gained the capacity to scale with the business, with each new organization handled as one more isolated tenant."
+          "text": "One codebase to maintain for every client. Onboarding went from about a week of manual work (estimated) to practically instant: the client creates an account and the system provisions everything. The client base grew more than 5x."
         }
-      ]
-    },
-    {
-      "name": "ai-harness-engineering",
-      "status": "shipped",
-      "kind": "work-case-study",
-      "one_liner": "Designed the context, rules and validation harness my team's AI coding agents work inside",
-      "url": null,
-      "repo": null,
-      "depth": 4,
+      ],
       "lane": [
+        "full-stack-engineer",
         "ai-engineer"
       ],
-      "skills": [
-        "AI Coding Agents",
-        "Prompt Engineering",
-        "Context Engineering",
-        "LLM Cost Optimization",
-        "Code Review Automation"
-      ],
       "evidence": [],
       "case_study": null,
+      "main_tech": "Node.js",
       "i18n": {
         "pt": {
-          "one_liner": "Desenhei o contexto, as regras e a validação dentro das quais os agentes de IA do meu time trabalham",
-          "role": "Desenhei e implantei o harness",
+          "title": "Migração para multitenant",
+          "one_liner": "Unifiquei uma codebase por cliente em uma plataforma multitenant: o onboarding foi de cerca de uma semana de trabalho manual para automático no cadastro, e a base de clientes cresceu mais de 5x",
+          "role": "Líder técnico da migração",
           "body": [
             {
               "type": "h2",
-              "text": "O ponto de partida"
+              "text": "O problema"
             },
             {
               "type": "p",
-              "text": "O time já usava agentes e ferramentas de AI coding, mas um agente só é tão bom quanto o que ele sabe sobre o projeto. Sem contexto e sem regras, o código gerado tende a ignorar a arquitetura e os padrões do time, e o trabalho volta na revisão."
+              "text": "Cada cliente tinha a própria codebase. Toda correção precisava ser repetida em cada cópia, e cada cliente novo exigia trabalho manual do time e cerca de uma semana (estimado) até ficar pronto. A arquitetura estava limitando o crescimento do negócio."
             },
             {
               "type": "h2",
@@ -702,134 +1196,27 @@
             },
             {
               "type": "p",
-              "text": "Desenhei o harness dentro do qual os agentes de IA do time trabalham. Ele tem três camadas:"
+              "text": "Liderei a migração para uma única codebase multitenant em Node.js e TypeScript, com um banco isolado por tenant e uma camada de middlewares que identifica a organização em cada requisição e carrega o contexto dela até o acesso aos dados."
             },
             {
               "type": "p",
-              "text": "Contexto: o que o agente precisa ler sobre o projeto antes de escrever código."
-            },
-            {
-              "type": "p",
-              "text": "Instruções e regras arquiteturais: como o código deve ser organizado e quais padrões são obrigatórios."
-            },
-            {
-              "type": "p",
-              "text": "Validação: mecanismos que conferem o que o agente produziu antes de chegar à revisão humana."
-            },
-            {
-              "type": "p",
-              "text": "Junto com o harness, integrei os agentes e as ferramentas de AI coding ao processo de engenharia do time, para que trabalhar com IA fosse o caminho padrão e não uma iniciativa individual."
+              "text": "Multitenancy era um domínio novo para mim. Pesquisei, validei cada decisão com provas de conceito e só depois levei para o time."
             },
             {
               "type": "quote",
-              "text": "O agente não precisa adivinhar a arquitetura quando ela está escrita onde ele lê."
+              "text": "Primeiro validar numa prova de conceito, depois mudar a produção junto com o time."
             },
             {
               "type": "h2",
-              "text": "O que isso mudou"
+              "text": "O que isso destravou"
             },
             {
               "type": "p",
-              "text": "O uso de IA deixou de depender de cada pessoa saber escrever bons prompts. O contexto e as regras ficam no projeto, versionados junto com o código, e valem para todo mundo do time."
-            }
-          ]
-        }
-      },
-      "featured": true,
-      "category": "ai",
-      "main_tech": "AI coding agents",
-      "role": "Designed and rolled out the harness",
-      "body": [
-        {
-          "type": "h2",
-          "text": "Where it started"
-        },
-        {
-          "type": "p",
-          "text": "The team was already using AI coding agents and tools, but an agent is only as good as what it knows about the project. Without context and rules, generated code tends to ignore the team's architecture and conventions, and the work comes back in review."
-        },
-        {
-          "type": "h2",
-          "text": "What I did"
-        },
-        {
-          "type": "p",
-          "text": "I designed the harness my team's AI agents work inside. It has three layers:"
-        },
-        {
-          "type": "p",
-          "text": "Context: what the agent needs to read about the project before writing code."
-        },
-        {
-          "type": "p",
-          "text": "Instructions and architectural rules: how code must be organized and which conventions are mandatory."
-        },
-        {
-          "type": "p",
-          "text": "Validation: checks on what the agent produced before it reaches human review."
-        },
-        {
-          "type": "p",
-          "text": "Alongside the harness, I brought AI agents and coding tools into the team's engineering process, so working with AI became the default path rather than an individual habit."
-        },
-        {
-          "type": "quote",
-          "text": "An agent doesn't have to guess the architecture when it's written down where the agent reads."
-        },
-        {
-          "type": "h2",
-          "text": "What it changed"
-        },
-        {
-          "type": "p",
-          "text": "Using AI stopped depending on each person writing good prompts. The context and rules live in the project, versioned with the code, and apply to everyone on the team."
-        }
-      ]
-    },
-    {
-      "name": "payments-idempotency",
-      "status": "shipped",
-      "kind": "work-case-study",
-      "one_liner": "Built a payments service with idempotent webhook processing, so retried events never charge twice",
-      "url": null,
-      "repo": null,
-      "depth": 4,
-      "lane": [
-        "full-stack-engineer"
-      ],
-      "skills": [
-        "Node.js",
-        "Express",
-        "Payments",
-        "Webhooks",
-        "Idempotency"
-      ],
-      "evidence": [],
-      "case_study": null,
-      "i18n": {
-        "pt": {
-          "one_liner": "Construí um serviço de pagamentos com webhooks idempotentes, para que eventos repetidos nunca cobrem duas vezes",
-          "role": "Construí o serviço de pagamentos",
-          "body": [
-            {
-              "type": "h2",
-              "text": "O ponto de partida"
+              "text": "Funcionalidades que antes eram inviáveis ficaram simples. Os temas dinâmicos são o exemplo mais claro: um tema novo antes significava uma codebase nova, e agora é uma pasta no projeto que reaproveita os mesmos componentes."
             },
             {
               "type": "p",
-              "text": "Em pagamentos, o mesmo evento pode chegar mais de uma vez: gateways reenviam webhooks quando não recebem confirmação, e uma requisição pode ser repetida depois de uma falha de rede. Se cada chegada for tratada como nova, a mesma transação é processada duas vezes."
-            },
-            {
-              "type": "h2",
-              "text": "O que eu fiz"
-            },
-            {
-              "type": "p",
-              "text": "Construí o sistema de pagamentos em Node.js e Express, com integração aos gateways, processamento dos webhooks e mecanismos de idempotência. Cada evento é identificado de forma única, e um evento que já foi processado é reconhecido e não gera efeito de novo."
-            },
-            {
-              "type": "quote",
-              "text": "Em pagamentos, receber o mesmo aviso duas vezes não pode significar cobrar duas vezes."
+              "text": "Os dados de cada cliente foram levados dos bancos legados para o novo formato com tenant, um cliente por vez, com uma ferramenta de migração dedicada em Python."
             },
             {
               "type": "h2",
@@ -837,23 +1224,40 @@
             },
             {
               "type": "p",
-              "text": "O processamento passou a tolerar reenvios e repetições sem duplicar transações, reduzindo as inconsistências entre o que o gateway registrava e o que a plataforma registrava."
+              "text": "Uma codebase só para manter, para todos os clientes. O onboarding foi de cerca de uma semana de trabalho manual (estimado) para praticamente instantâneo: o cliente cria a conta e o sistema provisiona tudo. A base de clientes cresceu mais de 5x."
             }
           ]
         }
-      },
+      }
+    },
+    {
+      "name": "spec-driven-development",
+      "title": "Spec-driven development with AI",
+      "status": "shipped",
+      "kind": "work-case-study",
+      "category": "ai",
       "featured": true,
-      "category": "fullstack",
-      "main_tech": "Node.js",
-      "role": "Built the payments service",
+      "depth": 4,
+      "one_liner": "Standardized how my team codes with AI through spec-driven development: 12% more pull requests per month, with less rework",
+      "url": null,
+      "repo": null,
+      "skills": [
+        "AI Coding Agents",
+        "Spec-Driven Development",
+        "Context Engineering",
+        "Prompt Engineering"
+      ],
+      "year": "2025",
+      "period": "2025",
+      "role": "Proposed and rolled out the process across the team",
       "body": [
         {
           "type": "h2",
-          "text": "Where it started"
+          "text": "The problem"
         },
         {
           "type": "p",
-          "text": "In payments, the same event can arrive more than once: gateways resend webhooks when they don't get an acknowledgment, and a request can be retried after a network failure. If every arrival is treated as new, the same transaction gets processed twice."
+          "text": "Everyone on the team used AI their own way. With no shared approach, generated code varied in style and quality, the project slowed down, and time went into rework and fixing each other's bugs."
         },
         {
           "type": "h2",
@@ -861,11 +1265,11 @@
         },
         {
           "type": "p",
-          "text": "I built the payments system in Node.js and Express, with gateway integrations, webhook processing and idempotency mechanisms. Every event is uniquely identified, and an event that was already processed is recognized and has no further effect."
+          "text": "I introduced spec-driven development. Before asking an agent for code, the developer writes a spec of what is being built, and the agent implements against it, following the project's context and rules. We standardized this flow across our projects."
         },
         {
           "type": "quote",
-          "text": "In payments, getting the same notice twice can never mean charging twice."
+          "text": "Write down what you're building first; then the agent has something to be held to."
         },
         {
           "type": "h2",
@@ -873,20 +1277,64 @@
         },
         {
           "type": "p",
-          "text": "Processing now tolerates resends and retries without duplicating transactions, reducing inconsistencies between what the gateway recorded and what the platform recorded."
+          "text": "The team shipped 12% more pull requests per month, measured by comparing the team's pull request count before and after the change. They were quality pull requests: less time went into rework and into fixing bugs introduced by others."
         }
-      ]
-    },
-    {
-      "name": "rag-hybrid-search-chromadb",
-      "status": "shipped",
-      "kind": "study",
-      "one_liner": "Benchmarked semantic, hybrid and reranked retrieval for RAG: hybrid search raised Recall@3 from 0.642 to 0.689 at ~2 ms extra latency",
-      "repo": "https://github.com/josetropalde/rag-hybrid-search-chromadb",
-      "depth": 3,
+      ],
       "lane": [
         "ai-engineer"
       ],
+      "evidence": [],
+      "case_study": null,
+      "main_tech": "AI coding agents",
+      "i18n": {
+        "pt": {
+          "title": "Spec-driven development com IA",
+          "one_liner": "Padronizei como o meu time programa com IA usando spec-driven development: 12% mais pull requests por mês, com menos retrabalho",
+          "role": "Propus e implantei o processo no time",
+          "body": [
+            {
+              "type": "h2",
+              "text": "O problema"
+            },
+            {
+              "type": "p",
+              "text": "Cada pessoa do time usava IA do seu jeito. Sem uma abordagem comum, o código gerado variava de estilo e de qualidade, o projeto desacelerava e o tempo ia para retrabalho e para corrigir bugs dos outros."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu fiz"
+            },
+            {
+              "type": "p",
+              "text": "Introduzi o spec-driven development. Antes de pedir código ao agente, a pessoa escreve uma especificação do que vai ser construído, e o agente implementa contra ela, seguindo o contexto e as regras do projeto. Padronizamos esse fluxo nos nossos projetos."
+            },
+            {
+              "type": "quote",
+              "text": "Primeiro escrever o que vai ser construído; aí o agente tem algo pelo qual ser cobrado."
+            },
+            {
+              "type": "h2",
+              "text": "O resultado"
+            },
+            {
+              "type": "p",
+              "text": "O time passou a entregar 12% mais pull requests por mês, medido comparando a quantidade de PRs do time antes e depois da mudança. Eram PRs de qualidade: menos tempo indo para retrabalho e para corrigir bugs introduzidos por outras pessoas."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rag-hybrid-search-chromadb",
+      "title": "Hybrid search lab for RAG",
+      "status": "shipped",
+      "kind": "study",
+      "category": "ai",
+      "featured": false,
+      "depth": 3,
+      "one_liner": "Benchmarked semantic, hybrid and reranked retrieval for RAG: hybrid search raised Recall@3 from 0.642 to 0.689 at ~2 ms extra latency",
+      "url": null,
+      "repo": "https://github.com/josetropalde/rag-hybrid-search-chromadb",
       "skills": [
         "Python",
         "RAG",
@@ -896,12 +1344,87 @@
         "ChromaDB",
         "Evals"
       ],
+      "year": "2026",
+      "period": "2026",
+      "role": "Solo project",
+      "body": [
+        {
+          "type": "h2",
+          "text": "The question"
+        },
+        {
+          "type": "p",
+          "text": "Is semantic search enough for RAG, or is it worth combining it with lexical search and reranking? Instead of choosing by opinion, I built a lab to measure it."
+        },
+        {
+          "type": "h2",
+          "text": "What I built"
+        },
+        {
+          "type": "p",
+          "text": "A modular, command-line RAG lab in Python that indexes a curated set of the FastAPI docs and compares retrieval, reranking and answer-generation strategies."
+        },
+        {
+          "type": "p",
+          "text": "Ingestion: Markdown cleaning, title extraction and recursive chunking with overlap."
+        },
+        {
+          "type": "p",
+          "text": "Retrieval: semantic (ChromaDB with all-MiniLM-L6-v2 embeddings), lexical (BM25) and hybrid, fusing both with Reciprocal Rank Fusion."
+        },
+        {
+          "type": "p",
+          "text": "Reranking: a ms-marco-MiniLM-L-6-v2 Cross-Encoder."
+        },
+        {
+          "type": "p",
+          "text": "Generation: prompts with source citations, on OpenAI or Ollama."
+        },
+        {
+          "type": "p",
+          "text": "Evaluation: a question dataset with retrieval metrics (Precision@3, Recall@3, MRR, latency) and deterministic answer metrics, with no LLM-as-a-judge."
+        },
+        {
+          "type": "h2",
+          "text": "What the numbers showed"
+        },
+        {
+          "type": "p",
+          "text": "Semantic: Precision@3 0.472, Recall@3 0.642, MRR 0.619, Avg. latency 17 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid (dense + BM25/RRF): Precision@3 0.478, Recall@3 0.689, MRR 0.670, Avg. latency 19 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid + Cross-Encoder: Precision@3 0.516, Recall@3 0.689, MRR 0.619, Avg. latency 203 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid search improved recall and MRR at almost no latency cost. The reranker raised precision but made retrieval roughly 10x slower, and MRR dropped."
+        },
+        {
+          "type": "quote",
+          "text": "Measure before choosing: the reranker looked like the obvious upgrade, and the numbers showed its price."
+        },
+        {
+          "type": "h2",
+          "text": "What I'm taking forward"
+        },
+        {
+          "type": "p",
+          "text": "The MRR drop with the reranker most likely comes from the ground truth, which marks the right file while ranking happens per chunk. The next step is chunk-level ground truth. This is the foundation I'm carrying into the career assistant on this site."
+        }
+      ],
+      "lane": [
+        "ai-engineer"
+      ],
       "evidence": [
         "benchmark table in README (Precision@3, Recall@3, MRR, latency)"
       ],
-      "category": "study",
       "main_tech": "Python",
-      "role": "Solo project",
+      "case_study": null,
       "i18n": {
         "pt": {
           "role": "Projeto solo",
@@ -975,134 +1498,76 @@
               "type": "p",
               "text": "A queda de MRR com o reranker provavelmente vem do gabarito, que marca o arquivo certo, enquanto o ranking acontece por chunk. O próximo passo é um gabarito no nível do chunk. É essa base que estou levando para o assistente de carreira deste site."
             }
-          ]
+          ],
+          "title": "Laboratório de busca híbrida para RAG"
         }
-      },
-      "case_study": null,
-      "url": null,
-      "body": [
-        {
-          "type": "h2",
-          "text": "The question"
-        },
-        {
-          "type": "p",
-          "text": "Is semantic search enough for RAG, or is it worth combining it with lexical search and reranking? Instead of choosing by opinion, I built a lab to measure it."
-        },
-        {
-          "type": "h2",
-          "text": "What I built"
-        },
-        {
-          "type": "p",
-          "text": "A modular, command-line RAG lab in Python that indexes a curated set of the FastAPI docs and compares retrieval, reranking and answer-generation strategies."
-        },
-        {
-          "type": "p",
-          "text": "Ingestion: Markdown cleaning, title extraction and recursive chunking with overlap."
-        },
-        {
-          "type": "p",
-          "text": "Retrieval: semantic (ChromaDB with all-MiniLM-L6-v2 embeddings), lexical (BM25) and hybrid, fusing both with Reciprocal Rank Fusion."
-        },
-        {
-          "type": "p",
-          "text": "Reranking: a ms-marco-MiniLM-L-6-v2 Cross-Encoder."
-        },
-        {
-          "type": "p",
-          "text": "Generation: prompts with source citations, on OpenAI or Ollama."
-        },
-        {
-          "type": "p",
-          "text": "Evaluation: a question dataset with retrieval metrics (Precision@3, Recall@3, MRR, latency) and deterministic answer metrics, with no LLM-as-a-judge."
-        },
-        {
-          "type": "h2",
-          "text": "What the numbers showed"
-        },
-        {
-          "type": "p",
-          "text": "Semantic: Precision@3 0.472, Recall@3 0.642, MRR 0.619, Avg. latency 17 ms."
-        },
-        {
-          "type": "p",
-          "text": "Hybrid (dense + BM25/RRF): Precision@3 0.478, Recall@3 0.689, MRR 0.670, Avg. latency 19 ms."
-        },
-        {
-          "type": "p",
-          "text": "Hybrid + Cross-Encoder: Precision@3 0.516, Recall@3 0.689, MRR 0.619, Avg. latency 203 ms."
-        },
-        {
-          "type": "p",
-          "text": "Hybrid search improved recall and MRR at almost no latency cost. The reranker raised precision but made retrieval roughly 10x slower, and MRR dropped."
-        },
-        {
-          "type": "quote",
-          "text": "Measure before choosing: the reranker looked like the obvious upgrade, and the numbers showed its price."
-        },
-        {
-          "type": "h2",
-          "text": "What I'm taking forward"
-        },
-        {
-          "type": "p",
-          "text": "The MRR drop with the reranker most likely comes from the ground truth, which marks the right file while ranking happens per chunk. The next step is chunk-level ground truth. This is the foundation I'm carrying into the career assistant on this site."
-        }
-      ]
+      }
     },
     {
       "name": "rag-from-scratch-typescript",
+      "title": "RAG from scratch",
       "status": "shipped",
       "kind": "study",
-      "one_liner": "RAG with no frameworks or vector database: embeddings, hand-written cosine similarity and grounded answers in TypeScript",
-      "repo": "https://github.com/josetropalde/rag-from-scratch-typescript",
+      "category": "study",
+      "featured": false,
       "depth": 1,
-      "lane": [
-        "ai-engineer"
-      ],
+      "one_liner": "Study: RAG with no frameworks or vector database, to understand embeddings and cosine similarity hands-on",
+      "repo": "https://github.com/josetropalde/rag-from-scratch-typescript",
       "skills": [
         "TypeScript",
         "RAG",
-        "Embeddings"
+        "Embeddings",
+        "OpenAI API"
       ],
-      "evidence": [],
-      "category": "study",
-      "main_tech": "TypeScript",
-      "role": "Solo project",
-      "i18n": {
-        "pt": {
-          "role": "Projeto solo",
-          "one_liner": "RAG sem frameworks nem banco vetorial: embeddings, similaridade de cosseno escrita à mão e respostas com contexto em TypeScript"
+      "year": "2026",
+      "period": "2026",
+      "role": "Solo study",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Why I built it"
+        },
+        {
+          "type": "p",
+          "text": "Before relying on frameworks, I wanted to see every step of RAG in my own code: embedding documents, ranking them with a hand-written cosine similarity function and grounding the answer in the best match."
+        },
+        {
+          "type": "h2",
+          "text": "What I learned"
+        },
+        {
+          "type": "p",
+          "text": "How much a framework hides. No chunking, top-1 retrieval and no relevance threshold are exactly the limits that pushed me to build the hybrid search lab next."
         }
-      },
-      "case_study": null,
-      "url": null
-    },
-    {
-      "name": "weather-intelligence-langchain-python",
-      "status": "shipped",
-      "kind": "study",
-      "one_liner": "AI-powered weather analysis using LangChain, OpenAI and Gemini",
-      "repo": "https://github.com/josetropalde/weather-intelligence-langchain-python",
-      "depth": 1,
+      ],
       "lane": [
         "ai-engineer"
       ],
-      "skills": [
-        "Python",
-        "LangChain",
-        "OpenAI",
-        "Gemini"
-      ],
       "evidence": [],
-      "category": "study",
-      "main_tech": "Python",
-      "role": "Solo project",
+      "main_tech": "TypeScript",
       "i18n": {
         "pt": {
-          "role": "Projeto solo",
-          "one_liner": "Análise de clima com IA usando LangChain, OpenAI e Gemini"
+          "role": "Estudo solo",
+          "one_liner": "Estudo: RAG sem frameworks nem banco vetorial, para entender embeddings e similaridade de cosseno na prática",
+          "title": "RAG do zero",
+          "body": [
+            {
+              "type": "h2",
+              "text": "Por que eu fiz"
+            },
+            {
+              "type": "p",
+              "text": "Antes de depender de frameworks, eu queria ver cada etapa do RAG no meu próprio código: gerar os embeddings dos documentos, ranquear com uma função de similaridade de cosseno escrita à mão e basear a resposta no melhor resultado."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu aprendi"
+            },
+            {
+              "type": "p",
+              "text": "O quanto um framework esconde. Sem chunking, com só o primeiro resultado e sem limite de relevância: foram exatamente esses limites que me levaram a construir o laboratório de busca híbrida depois."
+            }
+          ]
         }
       },
       "case_study": null,
