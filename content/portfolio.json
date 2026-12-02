@@ -63,11 +63,116 @@
     "linkedin": "https://www.linkedin.com/in/josetropalde",
     "email": "josehenrique.tropalde@gmail.com"
   },
+  "about": {
+    "photo": "/images/jose-tropalde.jpg",
+    "lead": "AI Engineer and full-stack engineer. I build LLM applications on top of the same production fundamentals I've been shipping for 5+ years.",
+    "body": [
+      {
+        "type": "h2",
+        "text": "What I do"
+      },
+      {
+        "type": "p",
+        "text": "I'm a software engineer with 5+ years designing, building and evolving web applications and scalable systems. My work sits across backend and frontend: software architecture, data modeling and performance, always aimed at solutions that are robust, efficient and measured by their results."
+      },
+      {
+        "type": "p",
+        "text": "I've worked through the whole development cycle, from architectural decisions and data modeling to implementation, testing, optimization and the long tail of evolving a product. The project I'm proudest of is leading my platform's migration to a multitenant architecture, the change that let it scale with the business."
+      },
+      {
+        "type": "h2",
+        "text": "Where I'm heading"
+      },
+      {
+        "type": "p",
+        "text": "Today I'm focusing my growth on AI engineering: building applications on top of large language models. I'm going deep on RAG, embeddings, reranking, information retrieval and workflow orchestration with LangChain and LangGraph, and I designed the context, rules and validation my team's AI coding agents work inside."
+      },
+      {
+        "type": "quote",
+        "text": "The future of software engineering is solid fundamentals, systems architecture and AI, together."
+      },
+      {
+        "type": "p",
+        "text": "I believe the future of software engineering is the combination of solid development fundamentals, systems architecture and AI. That's the engineer I'm becoming, and the kind of team I'm looking to join."
+      }
+    ],
+    "i18n": {
+      "pt": {
+        "lead": "AI Engineer e engenheiro full-stack. Construo aplicações com LLMs sobre os mesmos fundamentos de produção que entrego há mais de 5 anos.",
+        "body": [
+          {
+            "type": "h2",
+            "text": "O que eu faço"
+          },
+          {
+            "type": "p",
+            "text": "Sou engenheiro de software com 5+ anos projetando, desenvolvendo e evoluindo aplicações web e sistemas escaláveis. Atuo entre backend e frontend: arquitetura de software, modelagem de dados e performance, sempre buscando soluções robustas, eficientes e medidas pelo resultado."
+          },
+          {
+            "type": "p",
+            "text": "Participei de todas as etapas do ciclo de desenvolvimento, das decisões arquiteturais e da modelagem de dados até implementação, testes, otimização e a evolução contínua de um produto. O projeto de que mais me orgulho é ter liderado a migração da plataforma para uma arquitetura multitenant, a mudança que permitiu que ela escalasse junto com o negócio."
+          },
+          {
+            "type": "h2",
+            "text": "Para onde estou indo"
+          },
+          {
+            "type": "p",
+            "text": "Hoje estou direcionando minha evolução para AI engineering: construir aplicações sobre modelos de linguagem. Estou me aprofundando em RAG, embeddings, reranking, information retrieval e orquestração de workflows com LangChain e LangGraph, e desenhei o contexto, as regras e a validação dentro dos quais os agentes de IA do meu time trabalham."
+          },
+          {
+            "type": "quote",
+            "text": "O futuro da engenharia de software é fundamento sólido, arquitetura de sistemas e IA, juntos."
+          },
+          {
+            "type": "p",
+            "text": "Acredito que o futuro da engenharia de software está na combinação entre fundamentos sólidos de desenvolvimento, arquitetura de sistemas e IA. É esse engenheiro que estou me tornando, e é esse tipo de time que procuro."
+          }
+        ]
+      }
+    }
+  },
+  "recruiter": {
+    "highlights": [
+      {
+        "title": "Multitenant at scale",
+        "text": "Led a production SaaS platform's move to one isolated database per tenant, in Node.js and TypeScript."
+      },
+      {
+        "title": "AI agents with guardrails",
+        "text": "Designed the context, rules and validation my team's AI coding agents work inside."
+      },
+      {
+        "title": "RAG, measured",
+        "text": "Benchmarked semantic, hybrid and reranked retrieval: hybrid search lifted Recall@3 from 0.642 to 0.689."
+      }
+    ],
+    "i18n": {
+      "pt": {
+        "highlights": [
+          {
+            "title": "Multitenant em produção",
+            "text": "Liderei a migração de uma plataforma SaaS em produção para um banco isolado por tenant, em Node.js e TypeScript."
+          },
+          {
+            "title": "Agentes de IA com regras",
+            "text": "Desenhei o contexto, as regras e a validação dentro dos quais os agentes de IA do meu time trabalham."
+          },
+          {
+            "title": "RAG medido",
+            "text": "Comparei busca semântica, híbrida e com reranking: a híbrida subiu o Recall@3 de 0,642 para 0,689."
+          }
+        ]
+      }
+    }
+  },
   "skills": {
     "ai": [
       {
         "name": "RAG",
-        "proof": []
+        "proof": [
+          "artifact:rag-hybrid-search-chromadb"
+        ]
       },
       {
         "name": "LangGraph",
@@ -81,15 +186,22 @@
       },
       {
         "name": "Embeddings",
-        "proof": []
+        "proof": [
+          "artifact:rag-from-scratch-typescript",
+          "artifact:rag-hybrid-search-chromadb"
+        ]
       },
       {
         "name": "Reranking",
-        "proof": []
+        "proof": [
+          "artifact:rag-hybrid-search-chromadb"
+        ]
       },
       {
         "name": "LLM Evals",
-        "proof": []
+        "proof": [
+          "artifact:rag-hybrid-search-chromadb"
+        ]
       },
       {
         "name": "Prompt Engineering",
@@ -417,15 +529,21 @@
       "case_study": null,
       "i18n": {
         "pt": {
-          "one_liner": "Portfólio bilíngue (EN/PT) gerado a partir de um único registro JSON, com testes, CI e um assistente de IA embutido"
+          "one_liner": "Portfólio bilíngue (EN/PT) gerado a partir de um único registro JSON, com testes, CI e um assistente de IA embutido",
+          "role": "Projeto solo"
         }
-      }
+      },
+      "category": "fullstack",
+      "year": "2026",
+      "main_tech": "Next.js",
+      "role": "Solo project",
+      "period": "2026"
     },
     {
       "name": "multitenant-migration",
       "status": "shipped",
       "kind": "work-case-study",
-      "one_liner": "Led the move to a database-per-tenant architecture that supported 5x revenue growth",
+      "one_liner": "Led a production SaaS platform's migration to one isolated database per tenant",
       "url": null,
       "repo": null,
       "depth": 4,
@@ -444,9 +562,106 @@
       "case_study": null,
       "i18n": {
         "pt": {
-          "one_liner": "Liderei a migração para uma arquitetura com banco por tenant que sustentou um crescimento de 5x no faturamento"
+          "one_liner": "Liderei a migração de uma plataforma SaaS em produção para um banco isolado por tenant",
+          "role": "Líder técnico da migração",
+          "body": [
+            {
+              "type": "h2",
+              "text": "O ponto de partida"
+            },
+            {
+              "type": "p",
+              "text": "A plataforma atendia várias organizações, e cada nova organização aumentava a pressão sobre a mesma base. Para crescer junto com o negócio, ela precisava de uma arquitetura em que cada cliente tivesse os próprios dados isolados, sem que o time precisasse manter uma cópia da aplicação para cada um."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu fiz"
+            },
+            {
+              "type": "p",
+              "text": "Liderei a migração da plataforma para uma arquitetura multitenant, em Node.js e TypeScript. Cada tenant passou a ter um banco de dados isolado. Uma camada de middlewares identifica a organização em cada requisição e carrega o contexto dela até o acesso aos dados, então o código das funcionalidades não precisa saber de qual cliente está tratando."
+            },
+            {
+              "type": "quote",
+              "text": "Isolar os dados por tenant e resolver o contexto num único ponto da requisição foi o que deixou o resto do código simples."
+            },
+            {
+              "type": "h2",
+              "text": "As decisões"
+            },
+            {
+              "type": "p",
+              "text": "Banco isolado por tenant. Cada organização tem o próprio banco, o que separa os dados de um cliente dos outros e permite tratar cada tenant de forma independente."
+            },
+            {
+              "type": "p",
+              "text": "Contexto resolvido em middleware. A identificação do tenant fica concentrada na entrada da requisição, em vez de espalhada pelas regras de negócio."
+            },
+            {
+              "type": "p",
+              "text": "Liderança técnica. Além da implementação, conduzi o alinhamento técnico da mudança com o time."
+            },
+            {
+              "type": "h2",
+              "text": "O resultado"
+            },
+            {
+              "type": "p",
+              "text": "A plataforma ganhou capacidade de escalar com o negócio, e cada nova organização passou a ser só mais um tenant isolado."
+            }
+          ]
         }
-      }
+      },
+      "featured": true,
+      "category": "fullstack",
+      "main_tech": "Node.js",
+      "role": "Tech lead of the migration",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Where it started"
+        },
+        {
+          "type": "p",
+          "text": "The platform served many organizations, and each new one added pressure to the same foundation. To grow with the business, it needed an architecture where every customer's data was isolated, without the team maintaining a copy of the application per customer."
+        },
+        {
+          "type": "h2",
+          "text": "What I did"
+        },
+        {
+          "type": "p",
+          "text": "I led the platform's migration to a multitenant architecture in Node.js and TypeScript. Each tenant got its own isolated database. A middleware layer identifies the organization on every request and carries its context all the way to data access, so feature code never has to know which customer it is serving."
+        },
+        {
+          "type": "quote",
+          "text": "Isolating data per tenant and resolving context in one place in the request is what kept the rest of the code simple."
+        },
+        {
+          "type": "h2",
+          "text": "The decisions"
+        },
+        {
+          "type": "p",
+          "text": "One database per tenant. Each organization has its own database, which keeps one customer's data apart from the others and lets each tenant be handled independently."
+        },
+        {
+          "type": "p",
+          "text": "Context resolved in middleware. Tenant identification lives at the edge of the request instead of being scattered through business logic."
+        },
+        {
+          "type": "p",
+          "text": "Technical leadership. Beyond the implementation, I drove the technical alignment for the change across the team."
+        },
+        {
+          "type": "h2",
+          "text": "The result"
+        },
+        {
+          "type": "p",
+          "text": "The platform gained the capacity to scale with the business, with each new organization handled as one more isolated tenant."
+        }
+      ]
     },
     {
       "name": "ai-harness-engineering",
@@ -454,6 +669,7 @@
       "kind": "work-case-study",
       "one_liner": "Designed the context, rules and validation harness my team's AI coding agents work inside",
       "url": null,
+      "repo": null,
       "depth": 4,
       "lane": [
         "ai-engineer"
@@ -469,15 +685,112 @@
       "case_study": null,
       "i18n": {
         "pt": {
-          "one_liner": "Desenhei o contexto, as regras e a validação dentro das quais os agentes de IA do meu time trabalham"
+          "one_liner": "Desenhei o contexto, as regras e a validação dentro das quais os agentes de IA do meu time trabalham",
+          "role": "Desenhei e implantei o harness",
+          "body": [
+            {
+              "type": "h2",
+              "text": "O ponto de partida"
+            },
+            {
+              "type": "p",
+              "text": "O time já usava agentes e ferramentas de AI coding, mas um agente só é tão bom quanto o que ele sabe sobre o projeto. Sem contexto e sem regras, o código gerado tende a ignorar a arquitetura e os padrões do time, e o trabalho volta na revisão."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu fiz"
+            },
+            {
+              "type": "p",
+              "text": "Desenhei o harness dentro do qual os agentes de IA do time trabalham. Ele tem três camadas:"
+            },
+            {
+              "type": "p",
+              "text": "Contexto: o que o agente precisa ler sobre o projeto antes de escrever código."
+            },
+            {
+              "type": "p",
+              "text": "Instruções e regras arquiteturais: como o código deve ser organizado e quais padrões são obrigatórios."
+            },
+            {
+              "type": "p",
+              "text": "Validação: mecanismos que conferem o que o agente produziu antes de chegar à revisão humana."
+            },
+            {
+              "type": "p",
+              "text": "Junto com o harness, integrei os agentes e as ferramentas de AI coding ao processo de engenharia do time, para que trabalhar com IA fosse o caminho padrão e não uma iniciativa individual."
+            },
+            {
+              "type": "quote",
+              "text": "O agente não precisa adivinhar a arquitetura quando ela está escrita onde ele lê."
+            },
+            {
+              "type": "h2",
+              "text": "O que isso mudou"
+            },
+            {
+              "type": "p",
+              "text": "O uso de IA deixou de depender de cada pessoa saber escrever bons prompts. O contexto e as regras ficam no projeto, versionados junto com o código, e valem para todo mundo do time."
+            }
+          ]
         }
-      }
+      },
+      "featured": true,
+      "category": "ai",
+      "main_tech": "AI coding agents",
+      "role": "Designed and rolled out the harness",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Where it started"
+        },
+        {
+          "type": "p",
+          "text": "The team was already using AI coding agents and tools, but an agent is only as good as what it knows about the project. Without context and rules, generated code tends to ignore the team's architecture and conventions, and the work comes back in review."
+        },
+        {
+          "type": "h2",
+          "text": "What I did"
+        },
+        {
+          "type": "p",
+          "text": "I designed the harness my team's AI agents work inside. It has three layers:"
+        },
+        {
+          "type": "p",
+          "text": "Context: what the agent needs to read about the project before writing code."
+        },
+        {
+          "type": "p",
+          "text": "Instructions and architectural rules: how code must be organized and which conventions are mandatory."
+        },
+        {
+          "type": "p",
+          "text": "Validation: checks on what the agent produced before it reaches human review."
+        },
+        {
+          "type": "p",
+          "text": "Alongside the harness, I brought AI agents and coding tools into the team's engineering process, so working with AI became the default path rather than an individual habit."
+        },
+        {
+          "type": "quote",
+          "text": "An agent doesn't have to guess the architecture when it's written down where the agent reads."
+        },
+        {
+          "type": "h2",
+          "text": "What it changed"
+        },
+        {
+          "type": "p",
+          "text": "Using AI stopped depending on each person writing good prompts. The context and rules live in the project, versioned with the code, and apply to everyone on the team."
+        }
+      ]
     },
     {
       "name": "payments-idempotency",
       "status": "shipped",
       "kind": "work-case-study",
-      "one_liner": "Built a payments service with idempotent webhook processing that cut transaction inconsistencies by 30%",
+      "one_liner": "Built a payments service with idempotent webhook processing, so retried events never charge twice",
       "url": null,
       "repo": null,
       "depth": 4,
@@ -495,9 +808,276 @@
       "case_study": null,
       "i18n": {
         "pt": {
-          "one_liner": "Construí um serviço de pagamentos com processamento idempotente de webhooks que reduziu em 30% as inconsistências nas transações"
+          "one_liner": "Construí um serviço de pagamentos com webhooks idempotentes, para que eventos repetidos nunca cobrem duas vezes",
+          "role": "Construí o serviço de pagamentos",
+          "body": [
+            {
+              "type": "h2",
+              "text": "O ponto de partida"
+            },
+            {
+              "type": "p",
+              "text": "Em pagamentos, o mesmo evento pode chegar mais de uma vez: gateways reenviam webhooks quando não recebem confirmação, e uma requisição pode ser repetida depois de uma falha de rede. Se cada chegada for tratada como nova, a mesma transação é processada duas vezes."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu fiz"
+            },
+            {
+              "type": "p",
+              "text": "Construí o sistema de pagamentos em Node.js e Express, com integração aos gateways, processamento dos webhooks e mecanismos de idempotência. Cada evento é identificado de forma única, e um evento que já foi processado é reconhecido e não gera efeito de novo."
+            },
+            {
+              "type": "quote",
+              "text": "Em pagamentos, receber o mesmo aviso duas vezes não pode significar cobrar duas vezes."
+            },
+            {
+              "type": "h2",
+              "text": "O resultado"
+            },
+            {
+              "type": "p",
+              "text": "O processamento passou a tolerar reenvios e repetições sem duplicar transações, reduzindo as inconsistências entre o que o gateway registrava e o que a plataforma registrava."
+            }
+          ]
         }
-      }
+      },
+      "featured": true,
+      "category": "fullstack",
+      "main_tech": "Node.js",
+      "role": "Built the payments service",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Where it started"
+        },
+        {
+          "type": "p",
+          "text": "In payments, the same event can arrive more than once: gateways resend webhooks when they don't get an acknowledgment, and a request can be retried after a network failure. If every arrival is treated as new, the same transaction gets processed twice."
+        },
+        {
+          "type": "h2",
+          "text": "What I did"
+        },
+        {
+          "type": "p",
+          "text": "I built the payments system in Node.js and Express, with gateway integrations, webhook processing and idempotency mechanisms. Every event is uniquely identified, and an event that was already processed is recognized and has no further effect."
+        },
+        {
+          "type": "quote",
+          "text": "In payments, getting the same notice twice can never mean charging twice."
+        },
+        {
+          "type": "h2",
+          "text": "The result"
+        },
+        {
+          "type": "p",
+          "text": "Processing now tolerates resends and retries without duplicating transactions, reducing inconsistencies between what the gateway recorded and what the platform recorded."
+        }
+      ]
+    },
+    {
+      "name": "rag-hybrid-search-chromadb",
+      "status": "shipped",
+      "kind": "study",
+      "one_liner": "Benchmarked semantic, hybrid and reranked retrieval for RAG: hybrid search raised Recall@3 from 0.642 to 0.689 at ~2 ms extra latency",
+      "repo": "https://github.com/josetropalde/rag-hybrid-search-chromadb",
+      "depth": 3,
+      "lane": [
+        "ai-engineer"
+      ],
+      "skills": [
+        "Python",
+        "RAG",
+        "Hybrid Search",
+        "BM25",
+        "Reranking",
+        "ChromaDB",
+        "Evals"
+      ],
+      "evidence": [
+        "benchmark table in README (Precision@3, Recall@3, MRR, latency)"
+      ],
+      "category": "study",
+      "main_tech": "Python",
+      "role": "Solo project",
+      "i18n": {
+        "pt": {
+          "role": "Projeto solo",
+          "one_liner": "Comparei busca semântica, híbrida e com reranking para RAG: a híbrida subiu o Recall@3 de 0,642 para 0,689 com cerca de 2 ms a mais",
+          "body": [
+            {
+              "type": "h2",
+              "text": "A pergunta"
+            },
+            {
+              "type": "p",
+              "text": "Busca semântica sozinha basta para um RAG, ou vale combinar com busca lexical e reranking? Em vez de escolher por opinião, montei um laboratório para medir."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu construí"
+            },
+            {
+              "type": "p",
+              "text": "Um laboratório de RAG em Python, modular e de linha de comando, que indexa um conjunto curado da documentação do FastAPI e compara estratégias de busca, reranking e geração de resposta."
+            },
+            {
+              "type": "p",
+              "text": "Ingestão: limpeza do Markdown, extração de títulos e chunking recursivo com sobreposição."
+            },
+            {
+              "type": "p",
+              "text": "Busca: semântica (ChromaDB com embeddings all-MiniLM-L6-v2), lexical (BM25) e híbrida, unindo as duas com Reciprocal Rank Fusion."
+            },
+            {
+              "type": "p",
+              "text": "Reranking: Cross-Encoder ms-marco-MiniLM-L-6-v2."
+            },
+            {
+              "type": "p",
+              "text": "Geração: prompt com citação das fontes, usando OpenAI ou Ollama."
+            },
+            {
+              "type": "p",
+              "text": "Avaliação: um dataset de perguntas com métricas de busca (Precision@3, Recall@3, MRR, latência) e métricas determinísticas da resposta, sem LLM como juiz."
+            },
+            {
+              "type": "h2",
+              "text": "O que os números mostraram"
+            },
+            {
+              "type": "p",
+              "text": "Semântica: Precision@3 0,472, Recall@3 0,642, MRR 0,619, Latência média 17 ms."
+            },
+            {
+              "type": "p",
+              "text": "Híbrida (densa + BM25/RRF): Precision@3 0,478, Recall@3 0,689, MRR 0,670, Latência média 19 ms."
+            },
+            {
+              "type": "p",
+              "text": "Híbrida + Cross-Encoder: Precision@3 0,516, Recall@3 0,689, MRR 0,619, Latência média 203 ms."
+            },
+            {
+              "type": "p",
+              "text": "A busca híbrida melhorou recall e MRR quase sem custo de latência. O reranker aumentou a precisão, mas deixou a busca cerca de 10x mais lenta, e o MRR caiu."
+            },
+            {
+              "type": "quote",
+              "text": "Medir antes de escolher: o reranker parecia a melhoria óbvia, e os números mostraram o preço dele."
+            },
+            {
+              "type": "h2",
+              "text": "O que eu levo daqui"
+            },
+            {
+              "type": "p",
+              "text": "A queda de MRR com o reranker provavelmente vem do gabarito, que marca o arquivo certo, enquanto o ranking acontece por chunk. O próximo passo é um gabarito no nível do chunk. É essa base que estou levando para o assistente de carreira deste site."
+            }
+          ]
+        }
+      },
+      "case_study": null,
+      "url": null,
+      "body": [
+        {
+          "type": "h2",
+          "text": "The question"
+        },
+        {
+          "type": "p",
+          "text": "Is semantic search enough for RAG, or is it worth combining it with lexical search and reranking? Instead of choosing by opinion, I built a lab to measure it."
+        },
+        {
+          "type": "h2",
+          "text": "What I built"
+        },
+        {
+          "type": "p",
+          "text": "A modular, command-line RAG lab in Python that indexes a curated set of the FastAPI docs and compares retrieval, reranking and answer-generation strategies."
+        },
+        {
+          "type": "p",
+          "text": "Ingestion: Markdown cleaning, title extraction and recursive chunking with overlap."
+        },
+        {
+          "type": "p",
+          "text": "Retrieval: semantic (ChromaDB with all-MiniLM-L6-v2 embeddings), lexical (BM25) and hybrid, fusing both with Reciprocal Rank Fusion."
+        },
+        {
+          "type": "p",
+          "text": "Reranking: a ms-marco-MiniLM-L-6-v2 Cross-Encoder."
+        },
+        {
+          "type": "p",
+          "text": "Generation: prompts with source citations, on OpenAI or Ollama."
+        },
+        {
+          "type": "p",
+          "text": "Evaluation: a question dataset with retrieval metrics (Precision@3, Recall@3, MRR, latency) and deterministic answer metrics, with no LLM-as-a-judge."
+        },
+        {
+          "type": "h2",
+          "text": "What the numbers showed"
+        },
+        {
+          "type": "p",
+          "text": "Semantic: Precision@3 0.472, Recall@3 0.642, MRR 0.619, Avg. latency 17 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid (dense + BM25/RRF): Precision@3 0.478, Recall@3 0.689, MRR 0.670, Avg. latency 19 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid + Cross-Encoder: Precision@3 0.516, Recall@3 0.689, MRR 0.619, Avg. latency 203 ms."
+        },
+        {
+          "type": "p",
+          "text": "Hybrid search improved recall and MRR at almost no latency cost. The reranker raised precision but made retrieval roughly 10x slower, and MRR dropped."
+        },
+        {
+          "type": "quote",
+          "text": "Measure before choosing: the reranker looked like the obvious upgrade, and the numbers showed its price."
+        },
+        {
+          "type": "h2",
+          "text": "What I'm taking forward"
+        },
+        {
+          "type": "p",
+          "text": "The MRR drop with the reranker most likely comes from the ground truth, which marks the right file while ranking happens per chunk. The next step is chunk-level ground truth. This is the foundation I'm carrying into the career assistant on this site."
+        }
+      ]
+    },
+    {
+      "name": "rag-from-scratch-typescript",
+      "status": "shipped",
+      "kind": "study",
+      "one_liner": "RAG with no frameworks or vector database: embeddings, hand-written cosine similarity and grounded answers in TypeScript",
+      "repo": "https://github.com/josetropalde/rag-from-scratch-typescript",
+      "depth": 1,
+      "lane": [
+        "ai-engineer"
+      ],
+      "skills": [
+        "TypeScript",
+        "RAG",
+        "Embeddings"
+      ],
+      "evidence": [],
+      "category": "study",
+      "main_tech": "TypeScript",
+      "role": "Solo project",
+      "i18n": {
+        "pt": {
+          "role": "Projeto solo",
+          "one_liner": "RAG sem frameworks nem banco vetorial: embeddings, similaridade de cosseno escrita à mão e respostas com contexto em TypeScript"
+        }
+      },
+      "case_study": null,
+      "url": null
     },
     {
       "name": "weather-intelligence-langchain-python",
@@ -516,6 +1096,15 @@
         "Gemini"
       ],
       "evidence": [],
+      "category": "study",
+      "main_tech": "Python",
+      "role": "Solo project",
+      "i18n": {
+        "pt": {
+          "role": "Projeto solo",
+          "one_liner": "Análise de clima com IA usando LangChain, OpenAI e Gemini"
+        }
+      },
       "case_study": null,
       "url": null
     }
