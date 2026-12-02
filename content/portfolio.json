@@ -1,0 +1,527 @@
+{
+  "profile": {
+    "name": "José Tropalde",
+    "headline": "AI Engineer & Full-Stack Software Engineer building LLM applications (RAG, LangGraph) on top of production-grade TypeScript, Node.js and Python",
+    "target_role": "AI Engineer",
+    "target_roles": [
+      {
+        "role": "AI Engineer",
+        "level": "Mid-level",
+        "priority": 1,
+        "slug": "ai-engineer"
+      },
+      {
+        "role": "Full-Stack Engineer",
+        "level": "Mid-level",
+        "priority": 2,
+        "slug": "full-stack-engineer"
+      }
+    ],
+    "onet_code": "15-1252.00",
+    "years_experience": "5+",
+    "summary": "Software engineer with 5+ years shipping web platforms in TypeScript, Node.js, React and Python. I led a multitenant re-architecture that supported 5x revenue growth, and I now build LLM systems: I designed the context, architectural rules and validation harness my team's AI coding agents work inside, and I'm building RAG applications with LangGraph.",
+    "location": "Brazil",
+    "work_preference": "Remote (Brazil or international)",
+    "availability": "Available to start within 1 week",
+    "languages": [
+      {
+        "name": "Portuguese",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "C1 (Advanced)"
+      }
+    ],
+    "i18n": {
+      "pt": {
+        "headline": "AI Engineer & Engenheiro de Software Full-Stack construindo aplicações com LLMs (RAG, LangGraph) sobre uma base sólida de TypeScript, Node.js e Python",
+        "summary": "Engenheiro de software com 5+ anos entregando plataformas web em TypeScript, Node.js, React e Python. Liderei uma rearquitetura multitenant que sustentou um crescimento de 5x no faturamento e hoje construo sistemas com LLMs: desenhei o contexto, as regras arquiteturais e a validação dentro das quais os agentes de IA do meu time trabalham, e estou construindo aplicações RAG com LangGraph.",
+        "work_preference": "Remoto (Brasil ou exterior)",
+        "location": "Brasil",
+        "availability": "Disponível para começar em 1 semana",
+        "languages": [
+          {
+            "name": "Português",
+            "level": "Nativo"
+          },
+          {
+            "name": "Inglês",
+            "level": "C1 (Avançado)"
+          }
+        ],
+        "role_labels": [
+          "AI Engineer (Pleno)",
+          "Engenheiro Full-Stack (Pleno)"
+        ]
+      }
+    }
+  },
+  "links": {
+    "site": "https://josetropalde.dev",
+    "github": "https://github.com/josetropalde",
+    "linkedin": "https://www.linkedin.com/in/josetropalde",
+    "email": "josehenrique.tropalde@gmail.com"
+  },
+  "skills": {
+    "ai": [
+      {
+        "name": "RAG",
+        "proof": []
+      },
+      {
+        "name": "LangGraph",
+        "proof": []
+      },
+      {
+        "name": "LangChain",
+        "proof": [
+          "artifact:weather-intelligence-langchain-python"
+        ]
+      },
+      {
+        "name": "Embeddings",
+        "proof": []
+      },
+      {
+        "name": "Reranking",
+        "proof": []
+      },
+      {
+        "name": "LLM Evals",
+        "proof": []
+      },
+      {
+        "name": "Prompt Engineering",
+        "proof": [
+          "brag/entries/2026-12-02.md#ai-harness-engineering"
+        ]
+      },
+      {
+        "name": "AI Coding Agents",
+        "proof": [
+          "brag/entries/2026-12-02.md#ai-assisted-workflows",
+          "brag/entries/2026-12-02.md#ai-harness-engineering"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "TypeScript",
+        "proof": [
+          "brag/entries/2026-12-02.md#multitenant-migration"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "proof": [
+          "brag/entries/2021-12-31.md#features-shipped"
+        ]
+      },
+      {
+        "name": "Python",
+        "proof": [
+          "brag/entries/2024-12-31.md#python-etl"
+        ]
+      },
+      {
+        "name": "SQL",
+        "proof": [
+          "brag/entries/2024-12-31.md#query-optimization"
+        ]
+      },
+      {
+        "name": "PHP",
+        "proof": []
+      }
+    ],
+    "backend": [
+      {
+        "name": "Node.js",
+        "proof": [
+          "brag/entries/2026-12-02.md#multitenant-migration"
+        ]
+      },
+      {
+        "name": "Express",
+        "proof": [
+          "brag/entries/2024-12-31.md#payments-idempotency"
+        ]
+      },
+      {
+        "name": "Fastify",
+        "proof": [
+          "brag/entries/2024-12-31.md#auth-rbac"
+        ]
+      },
+      {
+        "name": "GraphQL",
+        "proof": [
+          "brag/entries/2026-12-02.md#graphql-payload"
+        ]
+      },
+      {
+        "name": "REST APIs",
+        "proof": [
+          "brag/entries/2021-12-31.md#backend-services"
+        ]
+      },
+      {
+        "name": "WebSockets",
+        "proof": []
+      }
+    ],
+    "frontend": [
+      {
+        "name": "React",
+        "proof": [
+          "brag/entries/2024-12-31.md#seo-core-web-vitals"
+        ]
+      },
+      {
+        "name": "Next.js",
+        "proof": [
+          "brag/entries/2024-12-31.md#seo-core-web-vitals",
+          "artifact:josetropalde.dev"
+        ]
+      },
+      {
+        "name": "Tailwind CSS",
+        "proof": [
+          "artifact:josetropalde.dev"
+        ]
+      },
+      {
+        "name": "React Native",
+        "proof": []
+      }
+    ],
+    "data": [
+      {
+        "name": "PostgreSQL",
+        "proof": [
+          "brag/entries/2024-12-31.md#query-optimization"
+        ]
+      },
+      {
+        "name": "MySQL",
+        "proof": [
+          "brag/entries/2024-12-31.md#query-optimization"
+        ]
+      },
+      {
+        "name": "Redis",
+        "proof": []
+      },
+      {
+        "name": "MongoDB",
+        "proof": []
+      },
+      {
+        "name": "DynamoDB",
+        "proof": []
+      },
+      {
+        "name": "Prisma",
+        "proof": []
+      },
+      {
+        "name": "Drizzle",
+        "proof": []
+      }
+    ],
+    "devops": [
+      {
+        "name": "Docker",
+        "proof": [
+          "brag/entries/2024-12-31.md#docker-cicd"
+        ]
+      },
+      {
+        "name": "GitHub Actions",
+        "proof": [
+          "artifact:josetropalde.dev"
+        ]
+      },
+      {
+        "name": "CI/CD",
+        "proof": [
+          "brag/entries/2024-12-31.md#docker-cicd"
+        ]
+      },
+      {
+        "name": "AWS",
+        "proof": [
+          "brag/entries/2024-12-31.md#docker-cicd"
+        ]
+      },
+      {
+        "name": "DigitalOcean",
+        "proof": []
+      }
+    ],
+    "testing": [
+      {
+        "name": "Jest",
+        "proof": []
+      },
+      {
+        "name": "Vitest",
+        "proof": [
+          "artifact:josetropalde.dev"
+        ]
+      },
+      {
+        "name": "Playwright",
+        "proof": [
+          "artifact:josetropalde.dev"
+        ]
+      },
+      {
+        "name": "React Testing Library",
+        "proof": []
+      },
+      {
+        "name": "TDD",
+        "proof": []
+      }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer II",
+      "org": "Nork Digital",
+      "location": "Brazil",
+      "start": "2025-01",
+      "end": "present",
+      "highlights": [
+        "brag/entries/2026-12-02.md#multitenant-migration",
+        "brag/entries/2026-12-02.md#ai-harness-engineering",
+        "brag/entries/2026-12-02.md#ai-assisted-workflows",
+        "brag/entries/2026-12-02.md#graphql-payload",
+        "brag/entries/2026-12-02.md#technical-leadership"
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Software Engineer II"
+        }
+      }
+    },
+    {
+      "title": "Software Engineer I",
+      "org": "Nork Digital",
+      "location": "Brazil",
+      "start": "2022-01",
+      "end": "2024-12",
+      "highlights": [
+        "brag/entries/2024-12-31.md#seo-core-web-vitals",
+        "brag/entries/2024-12-31.md#payments-idempotency",
+        "brag/entries/2024-12-31.md#query-optimization",
+        "brag/entries/2024-12-31.md#python-etl",
+        "brag/entries/2024-12-31.md#auth-rbac",
+        "brag/entries/2024-12-31.md#testing-quality",
+        "brag/entries/2024-12-31.md#docker-cicd"
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Engenheiro de Software I"
+        }
+      }
+    },
+    {
+      "title": "Software Engineering Intern",
+      "org": "Nork Digital",
+      "location": "Brazil",
+      "start": "2021-07",
+      "end": "2021-12",
+      "highlights": [
+        "brag/entries/2021-12-31.md#test-coverage",
+        "brag/entries/2021-12-31.md#features-shipped",
+        "brag/entries/2021-12-31.md#backend-services",
+        "brag/entries/2021-12-31.md#bug-recurrence"
+      ],
+      "i18n": {
+        "pt": {
+          "title": "Estagiário de Engenharia de Software"
+        }
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "Associate degree (Tecnólogo) in Systems Analysis and Development",
+      "school": "Cruzeiro do Sul Virtual",
+      "start": "2021-07",
+      "end": "2023-07",
+      "i18n": {
+        "pt": {
+          "degree": "Tecnólogo em Análise e Desenvolvimento de Sistemas"
+        }
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Deep JavaScript Foundations, v3",
+      "issuer": "Frontend Masters"
+    },
+    {
+      "name": "Complete Intro to React, v9",
+      "issuer": "Frontend Masters"
+    },
+    {
+      "name": "Complete Intro to Databases, v2",
+      "issuer": "Frontend Masters"
+    },
+    {
+      "name": "Practical Prompt Engineering",
+      "issuer": "Frontend Masters"
+    },
+    {
+      "name": "JavaScript: programando na linguagem da web",
+      "issuer": "Alura"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "josetropalde.dev",
+      "status": "in-progress",
+      "one_liner": "Bilingual (EN/PT) portfolio generated from a single JSON record, with tests, CI and an embedded AI assistant",
+      "url": null,
+      "repo": "https://github.com/josetropalde/josetropalde.dev",
+      "depth": 1,
+      "depth_target": 3,
+      "lane": [
+        "full-stack-engineer"
+      ],
+      "skills": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "i18n",
+        "Vitest",
+        "Playwright",
+        "GitHub Actions",
+        "SEO",
+        "Accessibility"
+      ],
+      "evidence": [],
+      "evidence_target": [
+        "Lighthouse scores",
+        "Playwright E2E in CI",
+        "ADR-001 single JSON record",
+        "JSON-LD Person schema",
+        "llms.txt"
+      ],
+      "case_study": null,
+      "i18n": {
+        "pt": {
+          "one_liner": "Portfólio bilíngue (EN/PT) gerado a partir de um único registro JSON, com testes, CI e um assistente de IA embutido"
+        }
+      }
+    },
+    {
+      "name": "multitenant-migration",
+      "status": "shipped",
+      "kind": "work-case-study",
+      "one_liner": "Led the move to a database-per-tenant architecture that supported 5x revenue growth",
+      "url": null,
+      "repo": null,
+      "depth": 4,
+      "lane": [
+        "full-stack-engineer",
+        "ai-engineer"
+      ],
+      "skills": [
+        "Node.js",
+        "TypeScript",
+        "Multitenancy",
+        "PostgreSQL",
+        "System Design"
+      ],
+      "evidence": [],
+      "case_study": null,
+      "i18n": {
+        "pt": {
+          "one_liner": "Liderei a migração para uma arquitetura com banco por tenant que sustentou um crescimento de 5x no faturamento"
+        }
+      }
+    },
+    {
+      "name": "ai-harness-engineering",
+      "status": "shipped",
+      "kind": "work-case-study",
+      "one_liner": "Designed the context, rules and validation harness my team's AI coding agents work inside",
+      "url": null,
+      "depth": 4,
+      "lane": [
+        "ai-engineer"
+      ],
+      "skills": [
+        "AI Coding Agents",
+        "Prompt Engineering",
+        "Context Engineering",
+        "LLM Cost Optimization",
+        "Code Review Automation"
+      ],
+      "evidence": [],
+      "case_study": null,
+      "i18n": {
+        "pt": {
+          "one_liner": "Desenhei o contexto, as regras e a validação dentro das quais os agentes de IA do meu time trabalham"
+        }
+      }
+    },
+    {
+      "name": "payments-idempotency",
+      "status": "shipped",
+      "kind": "work-case-study",
+      "one_liner": "Built a payments service with idempotent webhook processing that cut transaction inconsistencies by 30%",
+      "url": null,
+      "repo": null,
+      "depth": 4,
+      "lane": [
+        "full-stack-engineer"
+      ],
+      "skills": [
+        "Node.js",
+        "Express",
+        "Payments",
+        "Webhooks",
+        "Idempotency"
+      ],
+      "evidence": [],
+      "case_study": null,
+      "i18n": {
+        "pt": {
+          "one_liner": "Construí um serviço de pagamentos com processamento idempotente de webhooks que reduziu em 30% as inconsistências nas transações"
+        }
+      }
+    },
+    {
+      "name": "weather-intelligence-langchain-python",
+      "status": "shipped",
+      "kind": "study",
+      "one_liner": "AI-powered weather analysis using LangChain, OpenAI and Gemini",
+      "repo": "https://github.com/josetropalde/weather-intelligence-langchain-python",
+      "depth": 1,
+      "lane": [
+        "ai-engineer"
+      ],
+      "skills": [
+        "Python",
+        "LangChain",
+        "OpenAI",
+        "Gemini"
+      ],
+      "evidence": [],
+      "case_study": null,
+      "url": null
+    }
+  ],
+  "brag": {
+    "entries": "brag/entries",
+    "inbox": "brag/inbox"
+  }
+}

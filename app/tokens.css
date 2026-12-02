@@ -1,0 +1,81 @@
+@theme static {
+  --color-*: initial;
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --text-shadow-*: initial;
+
+  /* ---- Neutros ---- */
+  --color-ink: #15233F;          /* texto principal, bordas, fundo dos blocos escuros */
+  --color-ink-soft: #4A5670;     /* texto secundário (contraste ≥ 7:1 sobre o papel) */
+  --color-paper: #FFFBF0;        /* fundo da página */
+  --color-surface: #FFFFFF;      /* cards; também o "branco" de texto sobre escuro */
+  --color-neutral: #F2EEE2;      /* tags neutras, divisores, fundo do visualizador do CV */
+  --color-neutral-soft: #F7F3E8; /* células de fatos (página Recrutadores) */
+  --color-on-dark-soft: #C9D2E6; /* texto secundário sobre --color-ink */
+  --color-on-dark-code: #E8ECF7;
+
+  /* ---- Verde ---- */
+  --green-pastel: #CFEEDC;
+  --green-mid: #8FD3AE;
+  --green-strong: #0F7A4A;
+  --green-text: #0B5A37;         /* texto sobre verde pastel */
+
+  /* ---- Amarelo (destaque — usar com moderação, nunca como cor de texto) ---- */
+  --yellow-pastel: #FFF0B3;
+  --yellow-mid: #FFD84D;
+  --yellow-hover: #FFCE1F;
+  --yellow-text: #6B5300;        /* texto sobre amarelo pastel */
+  --yellow-line: #E3C65E;
+  --yellow-deep: #E3B800;
+
+  /* ---- Azul ---- */
+  --blue-pastel: #D3DEFF;
+  --blue-mid: #9DB4FF;
+  --blue-strong: #2846A8;        /* ação principal, links */
+  --blue-hover: #1D3585;
+  --blue-text: #1D3585;          /* texto sobre azul pastel */
+
+  /* ---- Tipografia ---- */
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --text-hero: clamp(44px, 6vw, 76px);   /* h1 da Home */
+  --text-h1: clamp(44px, 6vw, 68px);     /* h1 das páginas internas */
+  --text-h2: clamp(34px, 4vw, 52px);     /* títulos de seção */
+  --text-h3: 26px;                       /* título de card */
+  --text-lead: 20px;                     /* parágrafo de abertura */
+  --text-body: 18px;                     /* corpo (páginas de leitura: 19px) */
+  --text-small: 16px;
+  --text-label: 14px;                    /* eyebrow mono, MAIÚSCULAS, letter-spacing .08em */
+  --text-tag: 13px;
+
+  --tracking-display: -0.035em;          /* h1 */
+  --tracking-heading: -0.03em;           /* h2 */
+  --tracking-title: -0.02em;             /* h3 */
+  --tracking-label: 0.08em;
+
+  --leading-display: 1.03;
+  --leading-heading: 1.08;
+  --leading-body: 1.6;                   /* leitura longa: 1.7–1.75 */
+
+  /* ---- Raios ---- */
+  --radius-control: 16px;   /* botões */
+  --radius-chip: 12px;      /* chips de stack */
+  --radius-card-sm: 24px;
+  --radius-card: 28px;      /* cards de projeto */
+  --radius-block: 32px;     /* blocos de seção */
+  --radius-band: 40px;      /* faixas grandes (CTA) */
+  --radius-pill: 999px;     /* tags, navegação */
+
+  /* ---- Bordas ---- */
+  --border-strong: 2px solid var(--color-ink);
+  --border-soft: 2px solid var(--color-neutral);
+
+  /* ---- Layout ---- */
+  --container: 1200px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-gap: 112px;     /* espaço entre seções */
+  --touch-min: 44px;        /* alvo mínimo de toque; botões grandes: 52px */
+}

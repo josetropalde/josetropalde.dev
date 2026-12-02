@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-green-pastel: var(--green-pastel);
+  --color-green-mid: var(--green-mid);
+  --color-green-strong: var(--green-strong);
+  --color-green-text: var(--green-text);
+
+  --color-yellow-pastel: var(--yellow-pastel);
+  --color-yellow-mid: var(--yellow-mid);
+  --color-yellow-hover: var(--yellow-hover);
+  --color-yellow-text: var(--yellow-text);
+  --color-yellow-line: var(--yellow-line);
+  --color-yellow-deep: var(--yellow-deep);
+
+  --color-blue-pastel: var(--blue-pastel);
+  --color-blue-mid: var(--blue-mid);
+  --color-blue-strong: var(--blue-strong);
+  --color-blue-hover: var(--blue-hover);
+  --color-blue-text: var(--blue-text);
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+  body {
+    background: var(--color-paper);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a {
+    color: var(--blue-strong);
+  }
+  a:hover {
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--blue-strong);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: var(--yellow-mid);
+  }
+  ::selection {
+    background: var(--yellow-pastel);
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: var(--text-label);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-label);
+  }
+}
+
+@utility lift {
+  transition: transform 0.2s;
+  &:hover {
+    transform: translateY(-4px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: var(--color-surface);
+  }
+  .print-reset {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    gap: 0 !important;
+  }
+  .cv-sheet {
+    width: 210mm;
+    height: 297mm;
+    box-shadow: none;
+    outline: none !important;
+    margin: 0;
+    border-radius: 0 !important;
+  }
+  .cv-viewer {
+    background: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
