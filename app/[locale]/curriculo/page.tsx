@@ -20,6 +20,7 @@ export default async function Resume({ params }: { params: Promise<{ locale: str
   if (!isLocale(locale)) notFound();
   const s = t(locale).resume;
   const { record, brag, updated } = load();
+  const resumePdf = localize(record.links, locale).resume_pdf;
 
   return (
     <div className="container-page print-reset flex flex-col gap-9 pb-[112px] pt-14">
@@ -31,8 +32,8 @@ export default async function Resume({ params }: { params: Promise<{ locale: str
         </div>
         <div className="flex flex-wrap gap-3">
           <PrintButton label={s.print} />
-          {record.resume_pdf && (
-            <ButtonLink href={record.resume_pdf} variant="secondary" icon="download" className="text-[17px]" download>
+          {resumePdf && (
+            <ButtonLink href={resumePdf} variant="secondary" icon="download" className="text-[17px]" download>
               {s.download}
             </ButtonLink>
           )}

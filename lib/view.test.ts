@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Artifact, Book } from "./content";
-import { bookView, projectCard, readBooks } from "./view";
+import { bookView, otherBooks, projectCard, readBooks, shelfBooks } from "./view";
 
 const artifact: Artifact = {
   name: "ai-harness",
@@ -40,6 +40,11 @@ describe("projectCard", () => {
     expect(projectCard({ ...artifact, year: undefined }, "en").tags).toEqual([]);
   });
 
+  it("prefers main_tech over the first skill as the main tech tag", () => {
+    expect(projectCard({ ...artifact, main_tech: "Node.js" }, "en", { mainTech: true }).tags).toEqual(["Node.js"]);
+    expect(projectCard({ ...artifact, main_tech: "Node.js" }, "en").tags).toEqual(["2026"]);
+  });
+
   it("caps the stack at four technologies", () => {
     expect(projectCard(artifact, "en").stack).toBe("Python, TypeScript, Postgres, Docker");
   });
@@ -63,5 +68,24 @@ describe("books", () => {
   it("lists only read books, most recent first", () => {
     const out = readBooks([book("old", "read", "2025-01"), book("now", "reading"), book("new", "read", "2026-05"), book("q", "queue")]);
     expect(out.map((b) => b.slug)).toEqual(["new", "old"]);
+  });
+
+  it("puts every reading book on the shelf and leaves the queue and read list empty when there are none", () => {
+    const shelf = shelfBooks([book("a", "reading"), book("b", "reading"), book("c", "reading")]);
+    expect(shelf.reading.map((b) => b.slug)).toEqual(["a", "b", "c"]);
+    expect(shelf.next).toBeUndefined();
+    expect(shelf.read).toEqual([]);
+  });
+
+  it("finds the next book and caps the read list", () => {
+    const shelf = shelfBooks([book("r1", "read", "2026-01"), book("q", "queue"), book("r2", "read", "2026-02"), book("now", "reading")], 1);
+    expect(shelf.next?.slug).toBe("q");
+    expect(shelf.read.map((b) => b.slug)).toEqual(["r2"]);
+  });
+
+  it("suggests other reads even when every book is being read", () => {
+    const books = ["a", "b", "c", "d", "e"].map((s) => book(s, "reading"));
+    expect(otherBooks(books, "b").map((b) => b.slug)).toEqual(["a", "c", "d"]);
+    expect(otherBooks([book("x", "reading"), book("old", "read", "2025-01"), book("new", "read", "2026-01")], "x").map((b) => b.slug)).toEqual(["new", "old"]);
   });
 });

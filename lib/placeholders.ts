@@ -132,10 +132,6 @@ export const placeholders: {
       { title: "[Highlight 2]", text: "[What sets you apart: specialty, business domain, leadership.]" },
       { title: "[Highlight 3]", text: "[The kind of team and challenge you are looking for now.]" },
     ],
-    faq: [
-      { q: "Open to on-site work or relocation?", a: "[Your answer.]" },
-      { q: "Salary expectations?", a: "[Range, or “I'd rather talk about the full package”.]" },
-    ],
     i18n: {
       pt: {
         hiring: "[CLT · PJ]",
@@ -144,17 +140,12 @@ export const placeholders: {
           { title: "[Destaque 2]", text: "[O que te diferencia: especialidade, domínio de negócio, liderança.]" },
           { title: "[Destaque 3]", text: "[O tipo de time e de desafio que você procura agora.]" },
         ],
-        faq: [
-          { q: "Aceita presencial ou mudança?", a: "[Sua resposta.]" },
-          { q: "Pretensão salarial?", a: "[Faixa ou “prefiro conversar sobre o pacote completo”.]" },
-        ],
       },
     },
   },
 
   contact: {
-    response_time: "I reply within [2] business days",
     timezone: "Brasília time (UTC−3)",
-    i18n: { pt: { response_time: "Respondo em até [2] dias úteis", timezone: "horário de Brasília" } },
+    i18n: { pt: { timezone: "horário de Brasília" } },
   },
 };

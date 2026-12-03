@@ -28,6 +28,7 @@ export default async function Recruiters({ params }: { params: Promise<{ locale:
   const { links } = record;
   const p = localize(record.profile, locale);
   const rec = localize(record.recruiter, locale);
+  const resumePdf = localize(links, locale).resume_pdf;
   const { daily, also } = stackSplit(record);
   const name = record.profile.name;
   const roles = [...record.profile.target_roles].sort((a, b) => a.priority - b.priority);
@@ -43,12 +44,6 @@ export default async function Recruiters({ params }: { params: Promise<{ locale:
     { k: s.facts.english, v: english },
     { k: s.facts.focus, v: roles.map((r) => r.role).join(" / ") },
   ].filter((f): f is { k: string; v: string } => !!f.v);
-
-  const faq = [
-    p.availability && { q: s.whenStart, a: p.availability },
-    english && { q: s.workEnglish, a: english },
-    ...rec.faq,
-  ].filter((x): x is { q: string; a: string } => !!x);
 
   const timeline = record.experience.map((raw) => {
     const job = localize(raw, locale);
@@ -97,8 +92,8 @@ export default async function Recruiters({ params }: { params: Promise<{ locale:
           <FactGrid facts={facts} />
 
           <div className="flex flex-wrap gap-3">
-            {record.resume_pdf ? (
-              <ButtonLink href={record.resume_pdf} icon="download" download>
+            {resumePdf ? (
+              <ButtonLink href={resumePdf} icon="download" download>
                 {s.downloadResume}
               </ButtonLink>
             ) : (
@@ -107,11 +102,6 @@ export default async function Recruiters({ params }: { params: Promise<{ locale:
               </ButtonLink>
             )}
             {links.email && <CopyEmailButton email={links.email} label={s.copyEmail} copiedLabel={s.copied} />}
-            {rec.calendar_url && (
-              <ButtonLink href={rec.calendar_url} variant="outline" icon="calendar">
-                {s.schedule}
-              </ButtonLink>
-            )}
           </div>
         </div>
       </section>
@@ -180,20 +170,6 @@ export default async function Recruiters({ params }: { params: Promise<{ locale:
               <ProjectCompactCard key={a.name} p={projectCard(a, locale)} />
             ))}
         </div>
-      </section>
-
-      <section className="flex flex-col gap-6" aria-labelledby="faq-h">
-        <h2 id="faq-h" className={h2}>
-          {s.faq}
-        </h2>
-        <dl className="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-4">
-          {faq.map((f) => (
-            <div key={f.q} className="rounded-[20px] border-2 border-neutral bg-surface px-6 py-[22px]">
-              <dt className="font-bold">{f.q}</dt>
-              <dd className="mt-1 text-small text-ink-soft">{f.a}</dd>
-            </div>
-          ))}
-        </dl>
       </section>
 
       <section className="on-dark flex flex-wrap items-center justify-between gap-7 rounded-[36px] bg-ink p-[clamp(32px,4vw,56px)] text-surface">

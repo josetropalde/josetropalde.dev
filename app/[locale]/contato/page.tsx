@@ -66,10 +66,6 @@ export default async function Contact({ params }: { params: Promise<{ locale: st
 
       <div className="flex flex-wrap gap-x-8 gap-y-3 text-small text-ink-soft">
         <span className="inline-flex items-center gap-2">
-          <Icon name="clock" className="text-green-strong" />
-          {info.response_time}
-        </span>
-        <span className="inline-flex items-center gap-2">
           <Icon name="pin" className="text-green-strong" />
           {[p.location, info.timezone].filter(Boolean).join(" · ")}
         </span>

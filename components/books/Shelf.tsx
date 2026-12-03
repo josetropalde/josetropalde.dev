@@ -19,7 +19,8 @@ export function VerdictTag({ verdict, locale, white = false }: { verdict: Verdic
 
 export function ReadingNow({ book, next, locale }: { book: BookView; next?: BookView; locale: Locale }) {
   const s = t(locale).home;
-  const pct = book.page && book.pages ? Math.round((book.page / book.pages) * 100) : 0;
+  // page 0 or missing means "not started": no progress bar instead of 0%.
+  const progress = book.page && book.pages ? { page: book.page, pages: book.pages } : null;
   return (
     <div className="flex flex-col gap-7 rounded-block bg-yellow-pastel p-[clamp(28px,3vw,40px)]">
       <span className="inline-flex items-center gap-2 self-start rounded-pill bg-surface py-1.5 pl-2.5 pr-3.5 text-label font-semibold leading-snug text-yellow-text">
@@ -35,19 +36,19 @@ export function ReadingNow({ book, next, locale }: { book: BookView; next?: Book
             </Link>
           </h3>
           <span className="text-small text-ink-soft">{book.author}</span>
-          {book.page && book.pages ? (
+          {progress ? (
             <>
               <div
                 className="mt-2.5 h-3 overflow-hidden rounded-pill bg-surface"
                 role="progressbar"
                 aria-valuemin={0}
-                aria-valuemax={book.pages}
-                aria-valuenow={book.page}
-                aria-label={s.pageOf(book.page, book.pages)}
+                aria-valuemax={progress.pages}
+                aria-valuenow={progress.page}
+                aria-label={s.pageOf(progress.page, progress.pages)}
               >
-                <div className="h-full rounded-pill bg-green-strong" style={{ width: `${pct}%` }} />
+                <div className="h-full rounded-pill bg-green-strong" style={{ width: `${Math.round((progress.page / progress.pages) * 100)}%` }} />
               </div>
-              <span className="text-label font-semibold text-ink">{s.pageOf(book.page, book.pages)}</span>
+              <span className="text-label font-semibold text-ink">{s.pageOf(progress.page, progress.pages)}</span>
             </>
           ) : null}
         </div>
@@ -59,6 +60,28 @@ export function ReadingNow({ book, next, locale }: { book: BookView; next?: Book
         </div>
       )}
     </div>
+  );
+}
+
+/** The Home shelf: one card per book being read, then the read list. Blocks with no books are left out. */
+export function Bookshelf({
+  reading,
+  next,
+  read,
+  locale,
+}: {
+  reading: BookView[];
+  next?: BookView;
+  read: BookView[];
+  locale: Locale;
+}) {
+  return (
+    <>
+      {reading.map((b, i) => (
+        <ReadingNow key={b.slug} book={b} next={i === 0 ? next : undefined} locale={locale} />
+      ))}
+      {read.length > 0 && <ReadList books={read} locale={locale} />}
+    </>
   );
 }
 
