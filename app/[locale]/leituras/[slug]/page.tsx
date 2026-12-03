@@ -9,7 +9,7 @@ import { Eyebrow } from "@/components/ui/Tag";
 import { load } from "@/lib/content";
 import { href, isLocale, routes, t } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/meta";
-import { bookView } from "@/lib/view";
+import { bookView, otherBooks } from "@/lib/view";
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const raw = load().record.books.find((b) => b.slug === slug);
   if (!isLocale(locale) || !raw) return {};
   const b = bookView(raw, locale);
-  return pageMetadata(locale, `${routes.readings}/${slug}`, b.title, b.verdict_line);
+  return pageMetadata(locale, `${routes.readings}/${slug}`, b.title, b.verdict_line ?? b.note);
 }
 
 export default async function Review({ params }: { params: Params }) {
@@ -34,10 +34,7 @@ export default async function Review({ params }: { params: Params }) {
   if (!raw) notFound();
   const s = t(locale);
   const b = bookView(raw, locale);
-  const others = record.books
-    .filter((o) => o.slug !== slug && o.status === "read")
-    .slice(0, 3)
-    .map((o) => bookView(o, locale));
+  const others = otherBooks(record.books, slug).map((o) => bookView(o, locale));
 
   return (
     <div className="container-page flex max-w-[1000px]! flex-col gap-12 pb-[112px] pt-12 text-[19px] leading-[1.75]">

@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import type { BookView } from "@/lib/view";
 import { BookCover } from "./BookCover";
-import { ReadingNow } from "./Shelf";
+import { Bookshelf, ReadingNow } from "./Shelf";
 
 const book: BookView = {
   slug: "deep-work",
@@ -30,6 +30,34 @@ describe("ReadingNow", () => {
     render(<ReadingNow book={{ ...book, page: undefined }} next={next} locale="en" />);
     expect(screen.queryByRole("progressbar")).toBeNull();
     expect(screen.getByText(/Next Book/)).toBeTruthy();
+  });
+
+  it("hides the progressbar when the book is at page 0", () => {
+    render(<ReadingNow book={{ ...book, page: 0 }} locale="en" />);
+    expect(screen.queryByRole("progressbar")).toBeNull();
+    expect(screen.queryByText(/0%|Page 0/)).toBeNull();
+  });
+});
+
+describe("Bookshelf", () => {
+  const reading = (slug: string, title: string): BookView => ({ ...book, slug, title, page: 0, href: `/en/leituras/${slug}` });
+
+  it("shows every book being read and no queue or read-list block when there are none", () => {
+    render(<Bookshelf reading={[reading("a", "Book A"), reading("b", "Book B")]} read={[]} locale="en" />);
+    expect(screen.getAllByText("Reading now")).toHaveLength(2);
+    expect(screen.getByRole("link", { name: "Book A" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Book B" })).toBeTruthy();
+    expect(screen.queryByText("Next up:")).toBeNull();
+    expect(screen.queryByRole("heading", { name: "Already read" })).toBeNull();
+    expect(screen.queryByRole("progressbar")).toBeNull();
+  });
+
+  it("shows the next book once and the read list when they exist", () => {
+    const next: BookView = { ...book, slug: "q", title: "Queued", status: "queue" };
+    const done: BookView = { ...book, slug: "r", title: "Done", status: "read" };
+    render(<Bookshelf reading={[reading("a", "Book A"), reading("b", "Book B")]} next={next} read={[done]} locale="en" />);
+    expect(screen.getAllByText("Next up:")).toHaveLength(1);
+    expect(screen.getByRole("heading", { name: "Already read" })).toBeTruthy();
   });
 });
 

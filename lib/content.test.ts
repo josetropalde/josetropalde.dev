@@ -13,6 +13,7 @@ import {
   selectedWork,
   stackSplit,
   withFallbacks,
+  type Links,
   type Record,
 } from "./content";
 
@@ -42,6 +43,14 @@ describe("parseBrag", () => {
 });
 
 describe("localize", () => {
+  it("picks the résumé PDF for the locale and falls back to the base one", () => {
+    const links: Links = { site: "", github: "", linkedin: "", resume_pdf: "/cv/en/x.pdf", i18n: { pt: { resume_pdf: "/cv/pt/x.pdf" } } };
+    expect(localize(links, "en").resume_pdf).toBe("/cv/en/x.pdf");
+    expect(localize(links, "pt").resume_pdf).toBe("/cv/pt/x.pdf");
+    expect(localize({ ...links, i18n: undefined }, "pt").resume_pdf).toBe("/cv/en/x.pdf");
+    const noPdf: Links = { site: "", github: "", linkedin: "" };
+    expect(localize(noPdf, "pt")).not.toHaveProperty("resume_pdf");
+  });
   const obj = { title: "Engineer", org: "X", i18n: { pt: { title: "Engenheiro" } } };
   it("keeps English by default and drops i18n", () => {
     expect(localize(obj, "en")).toEqual({ title: "Engineer", org: "X" });
@@ -82,6 +91,13 @@ describe("the real content/ folder", () => {
   it("has no unresolved markers", () => {
     const { raw } = load();
     expect(JSON.stringify(raw)).not.toMatch(/\[(ask|measure|private)\b/i);
+  });
+  it("resolves a different résumé PDF per locale", () => {
+    const { record } = load();
+    const en = localize(record.links, "en").resume_pdf;
+    const pt = localize(record.links, "pt").resume_pdf;
+    expect(en).toBe("/cv/en/jose-tropalde.pdf");
+    expect(pt).toBe("/cv/pt/jose-tropalde.pdf");
   });
   it("lists the placeholders still in use (informative, never fails)", () => {
     const { placeholdersUsed } = load();

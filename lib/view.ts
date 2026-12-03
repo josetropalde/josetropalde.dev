@@ -20,7 +20,7 @@ export function projectCard(raw: Artifact, locale: Locale, opts: { mainTech?: bo
     summary: a.one_liner,
     tone: projectFamily(raw),
     category: s.categories[projectCategory(raw)],
-    tags: [opts.mainTech ? a.skills[0] : a.year].filter((x): x is string => !!x),
+    tags: [opts.mainTech ? (a.main_tech ?? a.skills[0]) : a.year].filter((x): x is string => !!x),
     role: a.role,
     stack: a.skills.slice(0, 4).join(", "),
   };
@@ -39,4 +39,19 @@ export function bookView(raw: Book, locale: Locale): BookView {
 
 export function readBooks(books: Book[]): Book[] {
   return books.filter((b) => b.status === "read").sort((a, b) => (b.read_at ?? "").localeCompare(a.read_at ?? ""));
+}
+
+/** What the Home shelf shows: every book being read, the next in the queue, and the latest read ones. */
+export function shelfBooks(books: Book[], readLimit = 3): { reading: Book[]; next?: Book; read: Book[] } {
+  return {
+    reading: books.filter((b) => b.status === "reading"),
+    next: books.find((b) => b.status === "queue"),
+    read: readBooks(books).slice(0, readLimit),
+  };
+}
+
+/** Other books to suggest under a review: read ones first (most recent), then the rest in record order. */
+export function otherBooks(books: Book[], slug: string, limit = 3): Book[] {
+  const rest = books.filter((b) => b.status !== "read");
+  return [...readBooks(books), ...rest].filter((b) => b.slug !== slug).slice(0, limit);
 }

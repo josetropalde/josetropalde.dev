@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProjectCard } from "@/components/cards/ProjectCard";
-import { ReadingNow, ReadList } from "@/components/books/Shelf";
+import { Bookshelf } from "@/components/books/Shelf";
 import { CtaBand } from "@/components/CtaBand";
 import { HeroComposition } from "@/components/shapes/HeroComposition";
 import { ButtonLink } from "@/components/ui/Button";
 import { Eyebrow, StatusBadge } from "@/components/ui/Tag";
 import { load, localize, selectedWork } from "@/lib/content";
 import { href, isLocale, routes, t } from "@/lib/i18n";
-import { bookView, projectCard, readBooks } from "@/lib/view";
+import { bookView, projectCard, shelfBooks } from "@/lib/view";
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,9 +17,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const { record } = load();
   const p = localize(record.profile, locale);
   const projects = selectedWork(record.artifacts).slice(0, 3);
-  const reading = record.books.find((b) => b.status === "reading");
-  const next = record.books.find((b) => b.status === "queue");
-  const read = readBooks(record.books).slice(0, 3);
+  const shelf = shelfBooks(record.books);
 
   return (
     <>
@@ -74,14 +72,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <p className="text-ink-soft">{s.home.shelfIntro}</p>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-start gap-6">
-          {reading && (
-            <ReadingNow
-              book={bookView(reading, locale)}
-              next={next ? bookView(next, locale) : undefined}
-              locale={locale}
-            />
-          )}
-          {read.length > 0 && <ReadList books={read.map((b) => bookView(b, locale))} locale={locale} />}
+          <Bookshelf
+            reading={shelf.reading.map((b) => bookView(b, locale))}
+            next={shelf.next ? bookView(shelf.next, locale) : undefined}
+            read={shelf.read.map((b) => bookView(b, locale))}
+            locale={locale}
+          />
         </div>
       </section>
 
